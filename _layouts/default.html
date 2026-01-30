@@ -3,49 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title | default: "Jignesh Shiyal | Data Scientist" }}</title>
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Jignesh Shiyal - Data Scientist & AI Engineer specializing in NLP, Computer Vision, and Machine Learning. Building scalable AI solutions.">
+    <meta name="keywords" content="Data Scientist, AI Engineer, Machine Learning, NLP, Computer Vision, Python, TensorFlow, PyTorch">
+    <meta name="author" content="Jignesh Shiyal">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ page.title | default: 'Jignesh Shiyal | Data Scientist & AI Engineer' }}">
+    <meta property="og:description" content="Data Scientist & AI Engineer specializing in NLP, Computer Vision, and Machine Learning.">
+    
+    <title>{{ page.title | default: "Jignesh Shiyal | Data Scientist & AI Engineer" }}</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/cv/profile_img.png">
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
 
+    <!-- Navigation -->
     <header class="navbar">
         <div class="container">
             <a href="/" class="logo">Jignesh Shiyal</a>
-            <!-- Mobile nav toggle (checkbox hack) -->
-            <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" />
+            
+            <!-- Mobile nav toggle -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true">
             <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
                 <i class="fas fa-bars" aria-hidden="true"></i>
             </label>
+            
             <nav>
                 <a href="/#about" class="nav-item">About</a>
                 <a href="/#skills" class="nav-item">Skills</a>
                 <a href="/#projects" class="nav-item">Projects</a>
                 <a href="/#experience" class="nav-item">Experience</a>
                 <a href="/blog.html" class="nav-item">Blog</a>
-                <!-- <a href="/#contact" class="nav-item">Contact</a> -->
-                <a href="https://www.linkedin.com/in/jigneshshiyal" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/jigneshshiyal" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="/#contact" class="nav-item">Contact</a>
+                <a href="https://www.linkedin.com/in/jigneshshiyal" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/jigneshshiyal" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
             </nav>
         </div>
     </header>
 
+    <!-- Main Content -->
     <main>
         {{ content }}
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; {% assign current_year = 'now' | date: '%Y' %}{{ current_year }} Jignesh Shiyal | Built with ❤️ and Jekyll</p>
+            <p>&copy; {% assign current_year = 'now' | date: '%Y' %}{{ current_year }} Jignesh Shiyal. Built with <span style="color: #ef4444;">❤</span> and Jekyll</p>
             <div class="footer-socials">
-                <a href="https://www.linkedin.com/in/jigneshshiyal" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/jigneshshiyal" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/jigneshshiyal" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/jigneshshiyal" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:jigneshshiyal7@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
             </div>
         </div>
     </footer>
 
+    <!-- Main JavaScript -->
+    <script src="/assets/js/main.js"></script>
 </body>
 </html>

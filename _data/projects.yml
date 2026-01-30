@@ -1,24 +1,29 @@
+- title: "MultiModel-RAG"
+  description: "Production-ready multimodal RAG system supporting text, audio, images, and video using CLIP, Whisper, FastAPI, and ChromaDB for enterprise search applications."
+  tags: ["Python", "RAG", "CLIP", "Whisper", "ChromaDB", "FastAPI"]
+  github: "https://github.com/jigneshshiyal/MultiModel-RAG"
+
+- title: "Advanced-RAG"
+  description: "Hybrid retrieval system combining Semantic + BM25 + MMR with cross-encoder reranking and Gemini integration for high-accuracy document search."
+  tags: ["Python", "RAG", "Hybrid Retrieval", "LangChain", "Gemini"]
+  github: "https://github.com/jigneshshiyal/Advanced-RAG"
+
+- title: "SmartResumeAgent"
+  description: "ATS-aware multi-agent resume optimization using LangChain, FastAPI, ChromaDB, and LangFuse. Generates and ranks resume variants tailored to specific job posts."
+  tags: ["Python", "LLM", "Multi-Agent", "LangChain", "FastAPI"]
+  github: "https://github.com/jigneshshiyal/SmartResumeAgent"
+
 - title: "FastTuneWhisper"
-  description: "FastTuneWhisper is a production-ready multimodal search system that enables fast text and image-based search over YouTube videos. It leverages fine-tuned Whisper, CLIP embeddings, and ChromaDB to build a searchable video content index."
+  description: "Fine-tuned Whisper with CTranslate2 optimization, reducing Word Error Rate by 50%. Production-ready speech-to-text pipeline."
   tags: ["Python", "Speech-to-Text", "Whisper", "CTranslate2"]
   github: "https://github.com/jigneshshiyal/FastTuneWhisper"
 
-- title: "VideoFusion Search"
-  description: "VideoFusionSearch is a production-ready multimodal search system that enables fast text and image-based search over YouTube videos. It leverages fine-tuned Whisper, CLIP embeddings, and ChromaDB to build a searchable video content index."
-  tags: ["Python", "Multimodal", "CLIP", "Vector Search"]
-  github: "https://github.com/jigneshshiyal/VideoFusionSearch"
-
 - title: "FaceKYC"
-  description: "Browser-based Face KYC (Know Your Customer) verification system using JavaScript for frontend capture and Deep Learning models for identity verification"
-  tags: ["Computer Vision", "JavaScript", "Python", "KYC"]
+  description: "Browser-based Face KYC verification system using Mediapipe with real-time selfie guidance for identity verification."
+  tags: ["Computer Vision", "JavaScript", "Python", "Mediapipe"]
   github: "https://github.com/jigneshshiyal/facekyc"
 
-- title: "SmartResumeAgent"
-  description: "An AI-powered multi-agent system that generates and ranks resume variants tailored to specific job posts using LLMs, keyword extraction, and ATS optimization"
-  tags: ["Python", "LLM", "Resume Builder", "Multi-Agent", "Gemini", "LangChain"]
-  github: "https://github.com/jigneshshiyal/SmartResumeAgent"
-
-- title: "whatsapp-group-contact-extractor-extension"
-  description: "A JavaScript browser extension to extract group contact information from WhatsApp Web by accessing the internal IndexedDB storage."
-  tags: ["JavaScript", "Chrome Extension", "WhatsApp"]
-  github: "https://github.com/jigneshshiyal/whatsapp-group-contact-extractor-extension"
+- title: "VideoFusion Search"
+  description: "Multimodal search system enabling fast text and image-based search over YouTube videos using fine-tuned Whisper, CLIP embeddings, and ChromaDB."
+  tags: ["Python", "Multimodal", "CLIP", "Vector Search"]
+  github: "https://github.com/jigneshshiyal/VideoFusionSearch"

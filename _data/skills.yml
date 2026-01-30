@@ -2,13 +2,31 @@
   icon: "fab fa-python"
 - name: SQL
   icon: "fas fa-database"
-- name: TensorFlow
+- name: LangChain
+  icon: "fas fa-link"
+- name: LangGraph
+  icon: "fas fa-project-diagram"
+- name: LLMs & Agents
   icon: "fas fa-robot"
-- name: PyTorch
+- name: RAG Systems
+  icon: "fas fa-search"
+- name: Whisper
+  icon: "fas fa-microphone"
+- name: CLIP
+  icon: "fas fa-image"
+- name: TensorFlow
   icon: "fas fa-brain"
-- name: AWS
-  icon: "fab fa-aws"
+- name: PyTorch
+  icon: "fas fa-fire"
+- name: FastAPI
+  icon: "fas fa-bolt"
 - name: Docker
   icon: "fab fa-docker"
 - name: Kubernetes
-  icon: "fas fa-dharmachakra" # A common icon for Kubernetes
+  icon: "fas fa-dharmachakra"
+- name: AWS
+  icon: "fab fa-aws"
+- name: ChromaDB
+  icon: "fas fa-layer-group"
+- name: Git
+  icon: "fab fa-git-alt"

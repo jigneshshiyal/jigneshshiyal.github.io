@@ -1,16 +1,30 @@
-- company: "Creditt+"
-  role: "Data Scientist"
-  period: "2024-Present"
+- company: "Intellect Design Arena"
+  role: "Consultant (Product Engineer) – GenAI"
+  period: "Dec 2025 - Present"
   points:
-    - "Built an AI-powered pipeline for bank statement analysis using Table Transformer + DistilBERT. The system classified 4x faster, reduced costs by 35%, and removed dependency on external APIs."
-    - "Automated KYC face matching with CNN + Mediapipe, cutting onboarding time by 40% and improving accuracy by 25%."
-    - "Delivered a video-audio compliance model with Whisper + CTranslate2 that ran at half the latency, with 20% higher accuracy and no external provider reliance."
+    - "Working on Purple Fabric GenAI platform, contributing to core LLM capabilities including chunking strategies, document ingestion pipelines, embedding workflows, and retrieval optimization."
+    - "Building multi-agent orchestration systems for enterprise banking workflows using LangGraph and internal agent frameworks, enabling autonomous task execution and reasoning."
+    - "Providing production support for GenAI services, improving stability, reducing latency, and optimizing cost for large-scale enterprise deployments."
+
+- company: "Credify Technologies"
+  role: "Data Scientist"
+  period: "Jan 2024 - Dec 2025"
+  points:
+    - "Built an LLM-powered repayment assistant using LangChain, LangGraph, MCP, and Razorpay API, reducing customer support load by 45%."
+    - "Developed a Table Transformer + DistilBERT-based extraction engine achieving 4× faster processing and 35% cost reduction by removing third-party APIs."
+    - "Implemented CNN + Mediapipe based identity verification system with 25% accuracy improvement and 40% faster inference."
+    - "Designed Whisper + face recognition pipeline with real-time compliance validation, improving latency 2× and accuracy 20%."
 
 - company: "Cybercom Creation"
-  role: "Software Developer"
-  period: "2023-2024"
+  role: "Software Engineer"
+  period: "Aug 2023 - Jan 2024"
   points:
-    - "Improved inventory accuracy by 30% through time-series demand forecasting models.Deployed YOLOv8 object detection to classify product images and improve catalog efficiency."
-    - "Reduced catalog mapping effort by 50% with image similarity and product-matching models (MobileNet, InceptionNet)."
-    - "Developed an event management system with Django + JavaScript to handle scheduling and registrations."
-    - "Integrated Razorpay payments for real-time, secure transactions."
+    - "Designed time-series forecasting and image-based product matching pipelines (MobileNet, InceptionNet), improving inventory accuracy by 30%."
+    - "Built CLIP/ViT/EfficientNet embedding pipelines with PySpark parallelization and FAISS-based similarity search for millions of images."
+    - "Reduced catalog mapping effort by 50% with image similarity and product-matching models."
+
+- company: "Cybercom Creation"
+  role: "Software Engineer Intern"
+  period: "Feb 2023 - Aug 2023"
+  points:
+    - "Built Django + JavaScript event platform with Razorpay payment integration."
