@@ -18,7 +18,7 @@ window.PORTFOLIO = {
     badge: "GenAI · Multi-Agent Systems · Production ML",
     tagline:
       "I build production-grade LLM systems, multi-agent workflows, and multimodal RAG pipelines — turning messy real-world data into fast, reliable AI products.",
-    photo: "assets/cv/profile_img.png",
+    photo: "assets/cv/profile_img.jpg",
     resumeUrl: "assets/cv/JigneshShiyal_Resume.pdf",
     location: "India",
     email: "jignesh.shiyal1122@gmail.com",

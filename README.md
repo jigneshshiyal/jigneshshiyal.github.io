@@ -10,7 +10,7 @@ Open **`data/portfolio.js`** and edit the sections directly. Every section is cl
 ### 2. Update your resume or profile photo
 Replace the files in `assets/cv/`:
 - `assets/cv/JigneshShiyal_Resume.pdf`
-- `assets/cv/profile_img.png`
+- `assets/cv/profile_img.jpg`
 
 ### 3. Add a new blog article
 1. Create a plain Markdown file in `posts/`, e.g. `posts/my-new-post.md`.

@@ -378,7 +378,7 @@ button {
 }
 
 .portrait-frame {
-  width: 264px;
+  width: 240px;
   aspect-ratio: 1 / 1;
   border-radius: var(--radius-lg);
   overflow: hidden;
@@ -391,7 +391,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center 25%;
 }
 
 /* Highlights Strip ---------------------------------------------------------- */
