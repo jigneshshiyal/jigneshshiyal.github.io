@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jignesh Shiyal — Data Scientist &amp; GenAI Engineer</title>
+  <meta name="description" content="Data Scientist & GenAI Engineer building production-grade LLM systems, multi-agent workflows, and multimodal RAG pipelines.">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jignesh Shiyal — Data Scientist & GenAI Engineer">
+  <meta property="og:description" content="Building production-grade LLM systems, multi-agent workflows, and multimodal RAG pipelines.">
+  <meta property="og:url" content="https://jigneshshiyal.github.io">
+  <link rel="icon" type="image/png" href="assets/cv/profile_img.png">
+
+  <!-- Preload critical hero image -->
+  <link rel="preload" as="image" href="assets/cv/profile_img.png" fetchpriority="high">
+
+  <!-- Prevent dark-mode flash before first paint -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+
+  <!-- Non-blocking editorial fonts (trimmed to exact weights used) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  </noscript>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" id="nav-brand">Jignesh Shiyal</a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="blog.html" class="nav-link">Writing</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-badge">GenAI · Multi-Agent Systems · Production ML</span>
+          </p>
+          <h1 class="hero-title" id="hero-name">Jignesh Shiyal</h1>
+          <p class="hero-role" id="hero-role">Data Scientist &amp; GenAI Engineer</p>
+          <p class="hero-tagline" id="hero-tagline">
+            I build production-grade LLM systems, multi-agent workflows, and multimodal RAG pipelines — turning messy real-world data into fast, reliable AI products.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="assets/cv/JigneshShiyal_Resume.pdf" class="btn btn-secondary" id="hero-resume" target="_blank" rel="noopener">
+              Download Resume
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-socials" id="hero-socials" aria-label="Social links"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img
+              id="hero-photo"
+              src="assets/cv/profile_img.png"
+              alt="Jignesh Shiyal"
+              width="264"
+              height="264"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact Highlights Strip -->
+      <div class="container">
+        <div class="highlights-bar" id="highlights-bar"></div>
+      </div>
+    </section>
+
+    <!-- 01 / About -->
+    <section id="about" class="section reveal">
+      <div class="container editorial-split">
+        <div class="section-label">
+          <span class="section-num">01</span>
+          <h2 class="section-heading">About</h2>
+        </div>
+        <div class="about-body" id="about-body"></div>
+      </div>
+    </section>
+
+    <!-- 02 / Experience -->
+    <section id="experience" class="section reveal">
+      <div class="container editorial-split">
+        <div class="section-label">
+          <span class="section-num">02</span>
+          <h2 class="section-heading">Experience</h2>
+        </div>
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- 03 / Projects -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-label">
+            <span class="section-num">03</span>
+            <h2 class="section-heading">Selected Projects</h2>
+          </div>
+          <div class="filter-pills" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 04 / Skills -->
+    <section id="skills" class="section reveal">
+      <div class="container editorial-split">
+        <div class="section-label">
+          <span class="section-num">04</span>
+          <h2 class="section-heading">Skills &amp; Stack</h2>
+        </div>
+        <div class="skills-groups" id="skills-groups"></div>
+      </div>
+    </section>
+
+    <!-- 05 / Writing -->
+    <section id="writing" class="section reveal">
+      <div class="container editorial-split">
+        <div class="section-label">
+          <span class="section-num">05</span>
+          <h2 class="section-heading">Writing</h2>
+          <a href="blog.html" class="section-sublink">All articles &rarr;</a>
+        </div>
+        <div class="writing-list" id="writing-list"></div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact -->
+    <section id="contact" class="section section-contact reveal">
+      <div class="container">
+        <div class="contact-card">
+          <span class="section-num">06 &middot; Contact</span>
+          <h2 class="contact-heading" id="contact-heading"></h2>
+          <p class="contact-desc" id="contact-desc"></p>
+
+          <div class="contact-actions">
+            <a href="#" class="btn btn-primary" id="contact-email-btn">Send an Email</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn">
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+
+          <div class="contact-meta" id="contact-links"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy"></p>
+      <div class="footer-links" id="footer-links"></div>
+    </div>
+  </footer>
+
+  <script defer src="data/portfolio.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</body>
+</html>
