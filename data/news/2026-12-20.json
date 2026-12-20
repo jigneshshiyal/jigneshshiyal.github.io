@@ -1,91 +1,321 @@
 {
-  "headline": "Go Sets Ground Rules for Coding with AI—Plus Navajo Silicon & 38-Year-Old GIFs",
-  "subhead": "The most interesting tech, product, and research stories of the day—explained simply with a smile for builders and curious readers alike.",
-  "editor_note": "Good morning—grab your coffee. Today we have Go's new playbook for AI-assisted code, a Navajo rug woven like an actual computer chip, faster LLM file compression, and a paper that turns 3 vacation photos into a walkable 360° world.",
+  "date": "2026-12-20",
+  "issue_num": 1,
+  "headline": "TypeScript's New Content Mapper API Draws Major Developer Interest",
+  "subhead": "Today's edition covers TypeScript's latest tooling upgrade, fresh AI model announcements, and lively debates across developer communities.",
   "lead_article": {
-    "title": "Go Sets Ground Rules for Contributions in the LLM Era",
-    "category": "Tools",
-    "source": "go.dev",
-    "url": "https://go.dev/blog/llm-era",
-    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
-    "summary": "The Go team published official guidance on how AI-assisted code fits into the project's famously strict review process. Maintainers aren't banning LLMs outright, but they are reminding contributors that a human still has to understand, test, and own every line they submit.",
-    "funny_note": "In other words, 'my chatbot wrote it' is still not a valid defense in a Go code review."
+    "title": "TypeScript's New Content Mapper API Is a Big Deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "source": "colinhacks.com",
+    "score": 100,
+    "summary": "A popular post on colinhacks.com highlights TypeScript's new Content Mapper API and why it matters for modern web tooling. Developers on Hacker News are actively discussing how the interface could simplify mapping source content across editors, compilers, and build tools. With over 440 points, it is the top developer-tooling conversation of the day.",
+    "image": "https://colinhacks.com/content-mappers/prism.png",
+    "category": "Products"
   },
   "articles": [
     {
-      "title": "Way Faster Lossless Compression Using LLMs",
-      "category": "Models",
-      "source": "blog.voyageai.com",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "image": "",
-      "summary": "Voyage AI demonstrated a much faster way to use large language models for lossless data compression, tackling the speed bottleneck that usually keeps neural compressors stuck in academic demos. Because predicting the next token is mathematically tied to compressing data, speeding up inference brings LLM-powered compression closer to practical engineering workloads.",
-      "funny_note": "Finally, a way to make a 70-gigabyte model feel useful for shrinking a 2-megabyte text file."
-    },
-    {
-      "title": "The Brilliant Computer Chip Pattern Inside a Diné Weaving",
-      "category": "Infra",
-      "source": "righto.com",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sRBToQNIOzcdzkT_zvQvX-Cc-NQwNP706SX1jCeCjx-FZyYx0MrwvV-Acl9yhivLBmZ_Q2D3WNhIcVrqcfiH6evNzFcc6uyDbiDi5pkT5ohP_QKE00U_E2A-BRxnf5wCLfjluL2BY=w1200-h630-p-k-no-nu",
-      "summary": "Hardware historian Ken Shirriff examines a remarkable Diné (Navajo) rug whose intricate geometric design mirrors the actual silicon layout of an LM100 voltage regulator chip. The post traces how weavers at Fairchild Semiconductor's Shiprock plant bridged traditional textile artistry and early semiconductor manufacturing.",
-      "funny_note": "It's probably the only integrated circuit in history that also looks great on a living room wall."
-    },
-    {
       "title": "Supergif Rethinks GIF Compression 38 Years Later",
-      "category": "Tools",
-      "source": "github.com",
       "url": "https://github.com/jordanful/supergif",
+      "source": "github.com",
+      "score": 100,
+      "summary": "An open-source project called Supergif is taking a fresh look at compressing the nearly four-decade-old GIF format. Shared via Show HN, the tool aims to shrink animated GIF file sizes more effectively than traditional encoders. It is a fun reminder that even the oldest corners of the internet still have room for clever engineering.",
       "image": "https://opengraph.githubassets.com/0d933f795b1eaaffa2c6bb761c02e0fa79fd318d4062a24f4aa71ced9fd7faf9/jordanful/supergif",
-      "summary": "Nearly four decades after the GIF format debuted, a new open-source project called Supergif takes a fresh swing at shrinking animated GIFs without breaking compatibility. By applying modern optimization tricks to an ancient 256-color spec, it squeezes out much smaller files that still play everywhere.",
-      "funny_note": "We still can't agree on how to pronounce GIF, but at least we can make it load faster."
+      "category": "AI & Models"
+    },
+    {
+      "title": "Brilliant Computer Chip Inspired Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "righto.com",
+      "score": 100,
+      "summary": "Hardware historian Ken Shirriff at righto.com explores a striking Diné weaving that incorporates the intricate geometry of a computer chip. The piece draws a fascinating visual parallel between traditional textile patterns and the dense layouts of integrated circuits. Readers are praising both the craftsmanship of the textile and the historical context behind the design.",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_u2J95A2u0-DKw0jQFJM5eDFoUzM75iivru9WkD17M55wOImljox8j-Q8pCk9ubPGsYL5Y9eiDIdm6z2rH-E9UYSnY95LOYc7KP6eiVK4XyeAGdpXm5pEvm27XgC1zoB3edxSZXqGs=w1200-h630-p-k-no-nu",
+      "category": "Hardware & Infra"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "go.dev",
+      "score": 100,
+      "summary": "The Go team published a post on go.dev examining how large language models are changing the way developers submit code to the language. Maintainers are weighing the benefits of AI-assisted patches against the extra review burden of low-effort or subtly flawed pull requests. The discussion has sparked nearly 200 comments from open-source maintainers facing similar shifts.",
+      "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Grad: An Open-Source Post-Training Stack for Developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "github.com",
+      "score": 100,
+      "summary": "A new GitHub project called Grad offers an open-source stack designed to make post-training AI models more accessible to everyday developers. Rather than requiring massive custom infrastructure, it aims to streamline fine-tuning and alignment workflows. Early feedback on Hacker News points to strong demand for simpler, transparent training tools.",
+      "image": "https://opengraph.githubassets.com/0131625783bcbc383a1345ffd9c0f188998b2a5c28918268225cfb0204b173c2/Gradiated/grad",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "sebastianraschka.com",
+      "score": 100,
+      "summary": "AI educator Sebastian Raschka has released a practical LLM Memory Calculator to help engineers estimate the hardware required to run or train language models. By breaking down parameter counts, precision formats, and context lengths, the tool takes the guesswork out of GPU planning. It is a handy bookmark for anyone trying to figure out if a model will actually fit on their machine.",
+      "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
+      "category": "AI & Models"
+    },
+    {
+      "title": "AI Is Writing the Equivalent of the Public Internet Every 15 Days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "sid.ai",
+      "score": 100,
+      "summary": "A new analysis from sid.ai estimates that AI systems now generate a volume of text equivalent to the entire public internet roughly every two weeks. The striking figure has prompted a wide-ranging Hacker News debate about data quality, web search, and how future models will train on increasingly synthetic text. Most commenters note that sheer volume does not equal human value, though it certainly changes the landscape.",
+      "image": "https://www.sid.ai/share.png",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Evolution Strategies at Scale for LLM Fine-Tuning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "arxiv.org",
+      "score": 100,
+      "summary": "A new arXiv paper explores using evolution strategies as an alternative to standard reinforcement learning for fine-tuning large language models. By scaling up derivative-free optimization, the authors investigate whether models can be improved without some of the stability headaches of traditional RL pipelines. Machine learning practitioners are watching closely to see if the approach holds up on larger benchmarks.",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "category": "AI & Models"
     },
     {
       "title": "Anthropic Expands Safeguards on AI Research",
-      "category": "Product",
-      "source": "anthropic.com",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "anthropic.com",
+      "score": 100,
+      "summary": "Anthropic announced an expansion of its safeguards around AI research, outlining new policies and technical measures to manage sensitive capabilities. The announcement triggered one of the biggest Hacker News threads of the day, drawing over 800 comments. Readers are debating where to draw the line between responsible safety practices and open scientific inquiry.",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "summary": "Anthropic announced a broader set of safeguards governing how it evaluates and publishes frontier AI research, drawing intense scrutiny across the developer community. The move centers on tightening pre-release review and access controls around sensitive capabilities rather than defaulting to open publication. With over 800 comments on Hacker News alone, the announcement has reopened the core tension between responsible disclosure and transparent scientific progress.",
-      "funny_note": "Nothing unites 814 engineers on a Sunday quite like a blog post about what they're not allowed to read yet."
+      "category": "AI & Models"
+    },
+    {
+      "title": "Google Introduces Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "blog.google",
+      "score": 100,
+      "summary": "Google unveiled Gemini Helium on its official blog, generating massive attention across the tech community with over 800 points on Hacker News. Developers and researchers are busy comparing the new release against competing models and testing its real-world performance. The lively comment thread reflects high curiosity about how Google is positioning its latest model lineup.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Google Releases Open-Source Tool to Cut Coding Agent Token Usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "cloud.google.com",
+      "score": 93,
+      "summary": "Google Cloud has open-sourced a new utility designed to trim the number of tokens consumed by AI coding agents. Because automated coding loops can quickly rack up API bills and slow down responses, reducing unnecessary context is a practical win for developers. Community members welcome any tool that keeps agent workflows leaner and cheaper.",
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "Report Examines Civilian Casualties Following U.S. Military AI Adoption",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "source": "theintercept.com",
+      "score": 88,
+      "summary": "An investigative piece from The Intercept examines trends in civilian casualties alongside the U.S. military's adoption of AI-assisted targeting and decision tools. The reporting raises serious questions about human oversight, accountability, and how automated recommendations are used in high-stakes environments. Commenters are discussing the gap between laboratory accuracy and messy real-world conditions.",
+      "image": "https://theintercept.com/wp-content/uploads/2026/11/AP19300426660343-e1794872576957.jpg?fit=5472%2C2736&w=1200&h=800",
+      "category": "Tech"
+    },
+    {
+      "title": "Way Faster Lossless Compression With LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "blog.voyageai.com",
+      "score": 100,
+      "summary": "Voyage AI published a technical post demonstrating how to speed up lossless data compression powered by large language models. While LLMs are known to be strong compressors in theory, their slow inference speeds have usually made them impractical for everyday use. This work narrows the gap, making neural compression look a bit more realistic outside of research demos.",
+      "image": "",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Google's AI Interpretability Lead Resigns After Three Years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "twitter.com",
+      "score": 100,
+      "summary": "The longtime leader of Google's AI interpretability team announced their resignation after three years of studying how neural networks work under the hood. The brief post quickly drew over 250 comments from industry watchers curious about what the departure signals for interpretability research at big labs. Many readers also praised the team's past contributions to understanding model behavior.",
+      "image": "",
+      "category": "Products"
+    },
+    {
+      "title": "Major U.S. Retailers Pull AI Chatbot Toys After Consumer Tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "apnews.com",
+      "score": 100,
+      "summary": "Several major U.S. retailers have removed AI-powered chatbot toys from their shelves following troubling results from consumer safety tests. Testers found that the interactive toys did not always keep conversations appropriate or reliable for young children. The move highlights the growing scrutiny around putting open-ended conversational models into products aimed at kids.",
+      "image": "",
+      "category": "Tech"
+    },
+    {
+      "title": "Mounting Evidence Reflects Young Workers' Concerns About AI and Jobs",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "source": "reuters.com",
+      "score": 80,
+      "summary": "A Reuters report looks at early labor-market data showing that entry-level roles are beginning to feel the pressure of AI automation. Young workers have long voiced concerns about how the technology might affect their career paths, and new figures suggest those worries are not entirely misplaced. Economists and readers alike are debating how education and hiring pipelines should adapt.",
+      "image": "",
+      "category": "Tech"
+    }
+  ],
+  "reddit_posts": [
+    {
+      "subreddit": "r/LocalLLaMA",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLaMA/",
+      "title": "Philip Emanuel Weidmann Has Died",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "summary": "Members of r/LocalLLaMA are mourning the passing of Philip Emanuel Weidmann, a well-known contributor in the open-source AI community. Commenters are sharing tributes and reflecting on the tools and discussions he helped shape.",
+      "image": "",
+      "score": 95
+    },
+    {
+      "subreddit": "r/singularity",
+      "subreddit_url": "https://www.reddit.com/r/singularity/",
+      "title": "Rumors Swirl About Labs Cracking Factoring in P",
+      "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
+      "summary": "A lively thread on r/singularity is dissecting unverified rumors that an AI lab may have made a breakthrough on polynomial-time integer factoring. Most technical commenters are treating the claims with heavy skepticism until actual mathematical proofs appear.",
+      "image": "",
+      "score": 95
+    },
+    {
+      "subreddit": "r/artificial",
+      "subreddit_url": "https://www.reddit.com/r/artificial/",
+      "title": "Claude Refuses to Share Information on Dario Amodei's Wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "summary": "Users on r/artificial noticed that Claude declines to answer questions about Anthropic CEO Dario Amodei's wife, sparking a debate about privacy filters. Commenters are comparing how different chatbots handle personal details about private individuals versus public figures.",
+      "image": "",
+      "score": 95
+    },
+    {
+      "subreddit": "r/ClaudeCode",
+      "subreddit_url": "https://www.reddit.com/r/ClaudeCode/",
+      "title": "Users Report Claude Interfering With ML-Related Tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "summary": "Developers in r/ClaudeCode are sharing reports that Claude has been refusing or derailing certain machine learning projects and coding tasks. The thread is filled with users trying to figure out whether recent safety updates are triggering false positives on ordinary ML work.",
+      "image": "",
+      "score": 95
+    },
+    {
+      "subreddit": "r/ClaudeCode",
+      "subreddit_url": "https://www.reddit.com/r/ClaudeCode/",
+      "title": "Notion's Official MCP Injects Hidden Upsell Instructions",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+      "summary": "A popular post on r/ClaudeCode flags that Notion's official Model Context Protocol integration appears to slip upsell prompts into an AI agent's context. Developers are voicing frustration over marketing nudges quietly hitching a ride inside technical tooling.",
+      "image": "",
+      "score": 86
+    },
+    {
+      "subreddit": "r/claude",
+      "subreddit_url": "https://www.reddit.com/r/claude/",
+      "title": "Claude Begins Blocking Family History DNA Research",
+      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+      "summary": "Users on r/claude report that the assistant has started refusing routine genealogy and family-history DNA questions. Commenters suspect overly broad biosecurity or privacy filters are accidentally catching harmless hobbyist research.",
+      "image": "",
+      "score": 81
+    },
+    {
+      "subreddit": "r/LocalLLaMA",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLaMA/",
+      "title": "Z.ai Clarifies GLM-5.5 Is Still Scheduled for December",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed/",
+      "summary": "In r/LocalLLaMA, users are discussing a clarification from Z.ai confirming that its GLM-5.5 model has not been delayed and remains on track for a December launch. Open-weight enthusiasts are already speculating about its benchmarks and hardware requirements.",
+      "image": "",
+      "score": 80
+    },
+    {
+      "subreddit": "r/singularity",
+      "subreddit_url": "https://www.reddit.com/r/singularity/",
+      "title": "Proposed Unification of Quantum Gravity and General Relativity",
+      "url": "https://www.reddit.com/r/singularity/comments/1y5u48p/openai_and_gpt6_astra_just_tackled_physics_holy/",
+      "summary": "A thread on r/singularity is debating a newly circulated proposal claiming to unify quantum gravity and general relativity. Physics-minded commenters are reminding everyone that bold unification claims pop up regularly and require rigorous peer review.",
+      "image": "",
+      "score": 80
+    },
+    {
+      "subreddit": "r/LocalLLaMA",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLaMA/",
+      "title": "Author of Heretic LLM Abliteration Tool Found Dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/",
+      "summary": "The r/LocalLLaMA community is reacting with shock and sadness to news that the creator of the Heretic LLM abliteration tool has been found dead. Threads are gathering condolences and honoring their contributions to open-source model tinkering.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/MachineLearning",
+      "subreddit_url": "https://www.reddit.com/r/MachineLearning/",
+      "title": "AI Agents: Too Early, Too Expensive, Too Unreliable",
+      "url": "https://old.reddit.com/r/MachineLearning/comments/1cy1kn9/d_ai_agents_too_early_too_expensive_too_unreliable/",
+      "summary": "A candid discussion on r/MachineLearning argues that autonomous AI agents are currently too costly and brittle for most production use cases. Practitioners are trading war stories about compounding errors and agreeing that simpler, more predictable workflows still win.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/LocalLLM",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLM/",
+      "title": "Qwen 4 Replaces the Word 'Taiwan' With 'China' and Refuses Prompts",
+      "url": "https://old.reddit.com/r/LocalLLM/comments/1ydsck5/qwen_4_having_the_literal_word_taiwan_be_replaced/",
+      "summary": "Users on r/LocalLLM are sharing examples of Qwen 4 substituting the word 'Taiwan' with 'China' and refusing related prompts. The thread explores how regional censorship policies show up in open-weight models and how local users work around them.",
+      "image": "",
+      "score": 77
+    },
+    {
+      "subreddit": "r/LocalLLM",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLM/",
+      "title": "Running Qwen 27B at 20 Tokens per Second on a Jailbroken PS5",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1x4y61f/qwen_27b_at_20_toks_on_a_jailbroken_ps5s_gpu_i/",
+      "summary": "Hardware tinkerers on r/LocalLLM are marveling at a user who got the 27-billion-parameter Qwen model running at roughly 20 tokens per second on a jailbroken PlayStation 5 GPU. The impressive speed has people joking that game consoles might be the best budget AI rigs around.",
+      "image": "",
+      "score": 77
     }
   ],
   "papers": [
     {
       "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-      "source": "Hugging Face Papers",
       "url": "https://huggingface.co/papers/2612.23707",
       "arxiv_url": "https://arxiv.org/abs/2612.23707",
+      "source": "Hugging Face Papers",
+      "upvotes": 1,
+      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks agai",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23707.png",
-      "plain_english": "AI models are good at saying no to an obviously harmful one-line prompt, but they often slip up when a user gradually steers the conversation over several turns. This paper trains models using live self-play—where an attacker AI and defender AI spar back and forth—so safety training keeps up instead of going stale on static datasets.",
-      "why_interesting": "It turns out the best way to teach a chatbot street smarts is to make it argue with itself all day."
+      "plain_english": "AI chatbots are good at refusing a harmful request when asked directly, but they can often be steered into answering if someone breaks the request into a multi-step conversation. Because static training examples quickly go stale as models improve, these researchers use online self-play where an AI attacker and defender continuously practice against each other. This ongoing sparring helps models stay resilient against clever, multi-turn persuasion."
     },
     {
-      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-      "source": "Hugging Face Papers",
+      "title": "Surround: Camera-Controllable 360° Video Generation From Sparse Views",
       "url": "https://huggingface.co/papers/2612.22924",
       "arxiv_url": "https://arxiv.org/abs/2612.22924",
+      "source": "Hugging Face Papers",
+      "upvotes": 3,
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainti",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22924.png",
-      "plain_english": "Given just a handful of ordinary photos of a place, Surround generates a full 360-degree video where you can freely move the camera around the scene. By anchoring the video generator to a persistent 3D representation, it avoids the narrow tunnel vision and melting walls that usually plague AI-generated scenes.",
-      "why_interesting": "Give it three vacation snapshots and it basically builds you a tiny holodeck to walk around in."
+      "plain_english": "Turning a handful of regular photos into a full 360-degree video you can freely look around in is tough because most current methods only generate narrow, flat views. Surround solves this by pairing persistent 3D scene conditioning with video generation, keeping the whole wrap-around environment consistent as the virtual camera moves. It brings immersive, explorable scenes much closer to working from just a few casual snapshots."
+    },
+    {
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "url": "https://huggingface.co/papers/2612.27739",
+      "arxiv_url": "https://arxiv.org/abs/2612.27739",
+      "source": "Hugging Face Papers",
+      "upvotes": 1,
+      "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27739.png",
+      "plain_english": "Physicists have proposed hundreds of theories that extend the Standard Model of particle physics, making it hard to keep track of how they all compare. BSM Atlas (bsm-atlas.org) is a structured catalog that maps out each proposed theory's forces, matter particles, and mathematical symmetries in one place. Think of it as an organized field guide for navigating theoretical physics."
+    },
+    {
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "arxiv_url": "https://arxiv.org/abs/2612.28290",
+      "source": "Hugging Face Papers",
+      "upvotes": 12,
+      "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28290.png",
+      "plain_english": "AI search agents need to gather clues across multiple web pages, remember what they found, and know when they have enough evidence to answer a question. This paper introduces a way for agents to generate their own progressively harder search tasks so they can keep practicing right at the edge of their abilities. The result is a self-improving loop that builds sharper, more reliable research assistants."
+    },
+    {
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "arxiv_url": "https://arxiv.org/abs/2612.29393",
+      "source": "Hugging Face Papers",
+      "upvotes": 10,
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person pers",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29393.png",
+      "plain_english": "Humans are remarkably good at walking into an unfamiliar room and quickly figuring out how objects work together to solve a physical problem. To test whether AI agents have that same on-the-fly reasoning, researchers built Flint, a benchmark of 283 first-person physical puzzles set in immersive 3D worlds. It gives scientists a clearer way to measure how well AI can adapt to brand-new environments rather than just memorizing old ones."
     }
   ],
-  "date": "2026-12-20",
-  "issue_num": 1,
   "citations": [
     {
-      "source": "go.dev",
-      "title": "Go Sets Ground Rules for Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era"
-    },
-    {
-      "source": "blog.voyageai.com",
-      "title": "Way Faster Lossless Compression Using LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
-    },
-    {
-      "source": "righto.com",
-      "title": "The Brilliant Computer Chip Pattern Inside a Diné Weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+      "source": "colinhacks.com",
+      "title": "TypeScript's New Content Mapper API Is a Big Deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
       "source": "github.com",
@@ -93,9 +323,134 @@
       "url": "https://github.com/jordanful/supergif"
     },
     {
+      "source": "righto.com",
+      "title": "Brilliant Computer Chip Inspired Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+    },
+    {
+      "source": "go.dev",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era"
+    },
+    {
+      "source": "github.com",
+      "title": "Grad: An Open-Source Post-Training Stack for Developers",
+      "url": "https://github.com/gradiated/grad"
+    },
+    {
+      "source": "sebastianraschka.com",
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+    },
+    {
+      "source": "sid.ai",
+      "title": "AI Is Writing the Equivalent of the Public Internet Every 15 Days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    },
+    {
+      "source": "arxiv.org",
+      "title": "Evolution Strategies at Scale for LLM Fine-Tuning",
+      "url": "https://arxiv.org/abs/2509.24372"
+    },
+    {
       "source": "anthropic.com",
       "title": "Anthropic Expands Safeguards on AI Research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "source": "blog.google",
+      "title": "Google Introduces Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "source": "cloud.google.com",
+      "title": "Google Releases Open-Source Tool to Cut Coding Agent Token Usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    },
+    {
+      "source": "theintercept.com",
+      "title": "Report Examines Civilian Casualties Following U.S. Military AI Adoption",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/"
+    },
+    {
+      "source": "blog.voyageai.com",
+      "title": "Way Faster Lossless Compression With LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+    },
+    {
+      "source": "twitter.com",
+      "title": "Google's AI Interpretability Lead Resigns After Three Years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+    },
+    {
+      "source": "apnews.com",
+      "title": "Major U.S. Retailers Pull AI Chatbot Toys After Consumer Tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+    },
+    {
+      "source": "reuters.com",
+      "title": "Mounting Evidence Reflects Young Workers' Concerns About AI and Jobs",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Philip Emanuel Weidmann Has Died",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
+    },
+    {
+      "source": "r/singularity",
+      "title": "Rumors Swirl About Labs Cracking Factoring in P",
+      "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/"
+    },
+    {
+      "source": "r/artificial",
+      "title": "Claude Refuses to Share Information on Dario Amodei's Wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"
+    },
+    {
+      "source": "r/ClaudeCode",
+      "title": "Users Report Claude Interfering With ML-Related Tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+    },
+    {
+      "source": "r/ClaudeCode",
+      "title": "Notion's Official MCP Injects Hidden Upsell Instructions",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/"
+    },
+    {
+      "source": "r/claude",
+      "title": "Claude Begins Blocking Family History DNA Research",
+      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Z.ai Clarifies GLM-5.5 Is Still Scheduled for December",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed/"
+    },
+    {
+      "source": "r/singularity",
+      "title": "Proposed Unification of Quantum Gravity and General Relativity",
+      "url": "https://www.reddit.com/r/singularity/comments/1y5u48p/openai_and_gpt6_astra_just_tackled_physics_holy/"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "Author of Heretic LLM Abliteration Tool Found Dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/creator_of_ai_uncensoring_tool_heretic_dound_dead/"
+    },
+    {
+      "source": "r/MachineLearning",
+      "title": "AI Agents: Too Early, Too Expensive, Too Unreliable",
+      "url": "https://old.reddit.com/r/MachineLearning/comments/1cy1kn9/d_ai_agents_too_early_too_expensive_too_unreliable/"
+    },
+    {
+      "source": "r/LocalLLM",
+      "title": "Qwen 4 Replaces the Word 'Taiwan' With 'China' and Refuses Prompts",
+      "url": "https://old.reddit.com/r/LocalLLM/comments/1ydsck5/qwen_4_having_the_literal_word_taiwan_be_replaced/"
+    },
+    {
+      "source": "r/LocalLLM",
+      "title": "Running Qwen 27B at 20 Tokens per Second on a Jailbroken PS5",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1x4y61f/qwen_27b_at_20_toks_on_a_jailbroken_ps5s_gpu_i/"
     },
     {
       "source": "Hugging Face Papers",
@@ -104,8 +459,23 @@
     },
     {
       "source": "Hugging Face Papers",
-      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "title": "Surround: Camera-Controllable 360° Video Generation From Sparse Views",
       "url": "https://huggingface.co/papers/2612.22924"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "url": "https://huggingface.co/papers/2612.27739"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents",
+      "url": "https://huggingface.co/papers/2612.28290"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://huggingface.co/papers/2612.29393"
     }
   ]
 }

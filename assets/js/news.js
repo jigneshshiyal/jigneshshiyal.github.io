@@ -1,5 +1,5 @@
 /* ============================================================================
-   The Morning Dispatch — Clean Classic Newspaper Renderer + Month Calendar
+   Daily News — Clean Normal Newspaper + Dedicated Reddit & Subreddits + Calendar
    Reads data/news/index.json & data/news/YYYY-MM-DD.json (zero dependencies)
    ============================================================================ */
 
@@ -16,6 +16,8 @@
     editions: [],
     editionMap: {},
     current: null,
+    activeCategory: "All",
+    activeSubreddit: "All",
     calYear: 2026,
     calMonth: 11,
   };
@@ -188,14 +190,32 @@
     });
   }
 
-  /* Render Normal Clean Newspaper ----------------------------------------- */
   function renderEdition() {
     var ed = state.current;
     if (!ed || !root) return;
 
     var lead = ed.lead_article || ed.lead_story || {};
-    var articles = ed.articles || ed.stories || [];
+    var allArticles = ed.articles || ed.stories || [];
+    var allReddit = ed.reddit_posts || [];
     var papers = ed.papers || [];
+
+    // Categories for main news
+    var cats = ["All"];
+    allArticles.forEach(function (a) {
+      if (a.category && cats.indexOf(a.category) === -1) cats.push(a.category);
+    });
+    var visibleArticles = allArticles.filter(function (a) {
+      return state.activeCategory === "All" || a.category === state.activeCategory;
+    });
+
+    // Subreddits list for dedicated Reddit section
+    var subs = ["All"];
+    allReddit.forEach(function (r) {
+      if (r.subreddit && subs.indexOf(r.subreddit) === -1) subs.push(r.subreddit);
+    });
+    var visibleReddit = allReddit.filter(function (r) {
+      return state.activeSubreddit === "All" || r.subreddit === state.activeSubreddit;
+    });
 
     var leadImgHtml = lead.image
       ? '<a class="lead-photo-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' +
@@ -203,11 +223,17 @@
         "</a>"
       : "";
 
-    var leadSummary = (lead.summary || lead.eli5 || "").trim();
+    var catPillsHtml = cats.length > 2
+      ? '<div class="section-filter-pills" role="group" aria-label="Filter stories by category">' +
+        cats.map(function (c) {
+          return '<button type="button" class="pill-btn" data-news-cat="' + esc(c) + '" aria-pressed="' + (c === state.activeCategory ? "true" : "false") + '">' + esc(c) + "</button>";
+        }).join("") +
+        "</div>"
+      : "";
 
-    var articlesHtml = articles.map(function (a) {
+    var articlesHtml = visibleArticles.map(function (a) {
       var href = a.url || (a.citations && a.citations[0] && a.citations[0].url) || "#";
-      var source = a.source || (a.citations && a.citations[0] && a.citations[0].source) || "Source";
+      var source = a.source || "Source";
       var summary = (a.summary || a.eli5 || "").trim();
       var photo = a.image
         ? '<a class="news-row-photo" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' +
@@ -228,25 +254,64 @@
       );
     }).join("");
 
+    // Dedicated Reddit & Subreddits Section
+    var subPillsHtml = subs.map(function (s) {
+      var label = s === "All" ? "All Subreddits (" + allReddit.length + ")" : s;
+      return '<button type="button" class="pill-btn" data-sub-filter="' + esc(s) + '" aria-pressed="' + (s === state.activeSubreddit ? "true" : "false") + '">' + esc(label) + "</button>";
+    }).join("");
+
+    var redditRowsHtml = visibleReddit.map(function (r) {
+      var photo = r.image
+        ? '<a class="news-row-photo" href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener noreferrer">' +
+          '<img src="' + esc(safeUrl(r.image)) + '" alt="' + esc(r.title) + '" loading="lazy" onerror="this.closest(\'.news-row-photo\').remove();this.closest(\'.news-row\').classList.add(\'no-photo\');">' +
+          "</a>"
+        : "";
+      var subUrl = r.subreddit_url || ("https://www.reddit.com/" + r.subreddit + "/");
+      return (
+        '<article class="news-row ' + (r.image ? "" : "no-photo") + '">' +
+        '  <div class="news-row-content">' +
+        '    <div class="story-meta"><a class="subreddit-tag" href="' + esc(safeUrl(subUrl)) + '" target="_blank" rel="noopener noreferrer">' + esc(r.subreddit) + "</a><span>&middot;</span><span>Reddit Community</span></div>" +
+        '    <h3 class="article-title"><a href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) + "</a></h3>" +
+        '    <p class="article-summary">' + esc(r.summary || "") + "</p>" +
+        '    <div class="paper-links">' +
+        '      <a class="read-source-link" href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener noreferrer">Open Thread / Story &#8599;</a>' +
+        '      <a class="read-source-link muted-link" href="' + esc(safeUrl(subUrl)) + '" target="_blank" rel="noopener noreferrer">Visit ' + esc(r.subreddit) + " &#8599;</a>" +
+        "    </div>" +
+        "  </div>" +
+        photo +
+        "</article>"
+      );
+    }).join("");
+
+    var redditSectionHtml = allReddit.length
+      ? '<section id="reddit-section" class="reddit-section" aria-label="Reddit and Subreddits">' +
+        '  <div class="section-bar">' +
+        '    <h2>Reddit &amp; Subreddits</h2>' +
+        '    <span class="news-mono">' + visibleReddit.length + " discussions across " + (subs.length - 1) + " subreddits</span>" +
+        "  </div>" +
+        '  <div class="section-filter-pills" role="group" aria-label="Filter by subreddit">' + subPillsHtml + "</div>" +
+        redditRowsHtml +
+        "</section>"
+      : "";
+
     var papersHtml = papers.length
-      ? '<section class="papers-list-section" aria-label="Interesting Research Papers">' +
-        '  <div class="section-bar"><h2>Research Papers</h2><span class="news-mono">Plain-English summaries</span></div>' +
+      ? '<section id="papers-section" class="papers-list-section" aria-label="Research Papers">' +
+        '  <div class="section-bar"><h2>Research Papers</h2><span class="news-mono">' + papers.length + " papers · Plain English</span></div>" +
         papers.map(function (p) {
           var pPhoto = p.image
             ? '<a class="news-row-photo" href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">' +
               '<img src="' + esc(safeUrl(p.image)) + '" alt="' + esc(p.title) + '" loading="lazy" onerror="this.closest(\'.news-row-photo\').remove();this.closest(\'.news-row\').classList.add(\'no-photo\');">' +
               "</a>"
             : "";
-          var summary = (p.plain_english || p.summary || "").trim();
           return (
             '<article class="news-row ' + (p.image ? "" : "no-photo") + '">' +
             '  <div class="news-row-content">' +
             '    <div class="story-meta"><span class="story-meta-cat">Paper</span><span>&middot;</span><span>' + esc(p.source || "Research") + "</span></div>" +
             '    <h3 class="article-title"><a href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(p.title) + "</a></h3>" +
-            '    <p class="article-summary">' + esc(summary) + "</p>" +
+            '    <p class="article-summary">' + esc((p.plain_english || p.summary || "").trim()) + "</p>" +
             '    <div class="paper-links">' +
             '      <a class="read-source-link" href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">Read Paper &#8599;</a>' +
-                   (p.arxiv_url && p.arxiv_url !== p.url ? '<a class="read-source-link" href="' + esc(safeUrl(p.arxiv_url)) + '" target="_blank" rel="noopener noreferrer">arXiv &#8599;</a>' : "") +
+                   (p.arxiv_url && p.arxiv_url !== p.url ? '<a class="read-source-link muted-link" href="' + esc(safeUrl(p.arxiv_url)) + '" target="_blank" rel="noopener noreferrer">arXiv &#8599;</a>' : "") +
             "    </div>" +
             "  </div>" +
             pPhoto +
@@ -263,6 +328,8 @@
       '      <span>' + esc(formatFullDate(ed.date)) + "</span>" +
       '      <span class="masthead-sep">&middot;</span>' +
       '      <span>Edition #' + esc(ed.issue_num || 1) + "</span>" +
+      '      <span class="masthead-sep">&middot;</span>' +
+      '      <span>' + (1 + allArticles.length + allReddit.length + papers.length) + " items</span>" +
       "    </div>" +
       '    <button type="button" class="calendar-trigger" id="open-calendar-btn">' +
       '      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>' +
@@ -271,25 +338,33 @@
       "  </div>" +
       '  <div class="masthead-center">' +
       '    <h1 class="masthead-name">Daily News</h1>' +
-      '    <p class="masthead-deck">Technology, products, and interesting research papers — summarized simply every morning at 8:30 AM IST.</p>' +
+      '    <p class="masthead-deck">Technology, products, Reddit communities, and research papers — summarized simply every morning at 8:30 AM IST.</p>' +
       "  </div>" +
+      '  <nav class="section-jump-bar" aria-label="Newspaper sections">' +
+      '    <a href="#top-story">Top Story</a>' +
+      '    <a href="#latest-stories">Latest News (' + allArticles.length + ")</a>" +
+           (allReddit.length ? '<a href="#reddit-section">Reddit &amp; Subreddits (' + allReddit.length + ")</a>" : "") +
+           (papers.length ? '<a href="#papers-section">Research Papers (' + papers.length + ")</a>" : "") +
+      "  </nav>" +
       "</section>" +
 
-      '<section class="lead-feature ' + (lead.image ? "" : "no-photo") + '" aria-label="Top story">' +
+      '<section id="top-story" class="lead-feature ' + (lead.image ? "" : "no-photo") + '" aria-label="Top story">' +
       leadImgHtml +
       '  <div>' +
       '    <div class="story-meta"><span class="story-meta-cat">Top Story &middot; ' + esc(lead.category || "Tech") + '</span><span>&middot;</span><span>' + esc(lead.source || "Source") + "</span></div>" +
       '    <h2 class="lead-title"><a href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(lead.title || ed.headline) + "</a></h2>" +
-      '    <p class="lead-summary">' + esc(leadSummary) + "</p>" +
+      '    <p class="lead-summary">' + esc((lead.summary || lead.eli5 || "").trim()) + "</p>" +
       '    <a class="read-source-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">Read full article (' + esc(lead.source || "source") + ") &#8599;</a>" +
       "  </div>" +
       "</section>" +
 
-      '<section class="news-list-section" aria-label="Latest stories">' +
-      '  <div class="section-bar"><h2>Latest Stories</h2><span class="news-mono">' + articles.length + " articles</span></div>" +
+      '<section id="latest-stories" class="news-list-section" aria-label="Latest news">' +
+      '  <div class="section-bar"><h2>Latest Tech &amp; Product News</h2><span class="news-mono">' + visibleArticles.length + " articles</span></div>" +
+      catPillsHtml +
       articlesHtml +
       "</section>" +
 
+      redditSectionHtml +
       papersHtml;
 
     var calBtn = document.getElementById("open-calendar-btn");
@@ -304,6 +379,22 @@
         calDialog.showModal();
       });
     }
+
+    root.querySelectorAll("[data-news-cat]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.activeCategory = btn.getAttribute("data-news-cat") || "All";
+        renderEdition();
+      });
+    });
+
+    root.querySelectorAll("[data-sub-filter]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.activeSubreddit = btn.getAttribute("data-sub-filter") || "All";
+        renderEdition();
+        var sec = document.getElementById("reddit-section");
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
   }
 
   function loadEdition(dateStr) {
@@ -314,6 +405,8 @@
       })
       .then(function (ed) {
         state.current = ed;
+        state.activeCategory = "All";
+        state.activeSubreddit = "All";
         renderEdition();
         if (window.history && window.history.replaceState) {
           var url = new URL(window.location.href);

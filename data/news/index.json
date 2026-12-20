@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-20T19:00:00Z",
+  "updated_at": "2026-12-20T19:09:08Z",
   "editions": [
     {
       "date": "2026-12-20",
       "issue_num": 1,
-      "headline": "Go Sets Ground Rules for Coding with AI—Plus Navajo Silicon & 38-Year-Old GIFs",
-      "subhead": "The most interesting tech, product, and research stories of the day—explained simply with a smile for builders and curious readers alike.",
-      "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
-      "article_count": 5,
-      "paper_count": 2
+      "headline": "TypeScript's New Content Mapper API Draws Major Developer Interest",
+      "subhead": "Today's edition covers TypeScript's latest tooling upgrade, fresh AI model announcements, and lively debates across developer communities.",
+      "image": "https://colinhacks.com/content-mappers/prism.png",
+      "article_count": 16,
+      "reddit_count": 12,
+      "paper_count": 5
     }
   ]
 }

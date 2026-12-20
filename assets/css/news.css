@@ -322,6 +322,83 @@
   transform: scale(1.02);
 }
 
+/* Section Jump Bar, Filter Pills & Dedicated Reddit Section --------------- */
+
+.section-jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem 1.25rem;
+  margin-top: 1.15rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.section-jump-bar a:hover {
+  color: var(--accent);
+}
+
+.section-filter-pills {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 0.45rem;
+  padding-bottom: 0.95rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pill-btn {
+  flex: none;
+  background: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.34rem 0.82rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.pill-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.pill-btn[aria-pressed="true"] {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+
+.reddit-section {
+  margin-bottom: 2.75rem;
+  padding-top: 0.5rem;
+}
+
+.subreddit-tag {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  text-transform: none;
+}
+
+.subreddit-tag:hover {
+  text-decoration: underline;
+}
+
+.muted-link {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
 /* Interesting Papers Section ---------------------------------------------- */
 
 .papers-section {
