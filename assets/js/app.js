@@ -356,10 +356,10 @@
           '<article class="home-news-card ' + (latest.image ? "" : "no-photo") + '">' +
           thumb +
           '  <div class="home-news-body">' +
-          '    <div class="story-meta" style="margin-bottom:0"><span class="story-meta-cat">The Morning Dispatch</span><span>&middot;</span><span>' + escapeHtml(formatDate(latest.date)) + '</span><span>&middot;</span><span>Daily at 8:30 AM IST</span></div>' +
+          '    <div class="story-meta" style="margin-bottom:0"><span class="story-meta-cat">Daily News</span><span>&middot;</span><span>' + escapeHtml(formatDate(latest.date)) + '</span><span>&middot;</span><span>8:30 AM IST</span></div>' +
           '    <h3 class="home-news-title"><a href="news.html">' + escapeHtml(latest.headline) + '</a></h3>' +
-          '    <p class="home-news-desc">' + escapeHtml(latest.subhead || "Curated tech, product stories, and interesting research explained simply.") + '</p>' +
-          '    <div style="margin-top:0.25rem"><a href="news.html" class="read-source-link">Read Today\u2019s Newspaper &amp; Calendar &rarr;</a></div>' +
+          '    <p class="home-news-desc">' + escapeHtml(latest.subhead || "Curated technology, product news, and interesting research papers summarized simply.") + '</p>' +
+          '    <div style="margin-top:0.25rem"><a href="news.html" class="read-source-link">Read Daily News &rarr;</a></div>' +
           '  </div>' +
           '</article>';
       })

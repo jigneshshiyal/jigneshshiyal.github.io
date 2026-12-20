@@ -274,9 +274,52 @@
 
 .article-summary {
   margin: 0 0 0.75rem;
-  font-size: 0.95rem;
+  font-size: 0.96rem;
   color: var(--text-secondary);
-  line-height: 1.65;
+  line-height: 1.68;
+}
+
+/* Classic Normal Newspaper Story Rows (Text Left, Article Photo Right) ---- */
+
+.news-list-section,
+.papers-list-section {
+  margin-bottom: 2.5rem;
+}
+
+.news-row {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 1.75rem;
+  align-items: start;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.news-row:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.news-row.no-photo {
+  grid-template-columns: 1fr;
+}
+
+.news-row-photo {
+  display: block;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+
+.news-row-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.news-row-photo:hover img {
+  transform: scale(1.02);
 }
 
 /* Interesting Papers Section ---------------------------------------------- */
@@ -570,8 +613,17 @@
   .lead-feature,
   .articles-grid,
   .papers-grid,
+  .news-row,
   .home-news-card {
     grid-template-columns: 1fr;
+  }
+
+  .news-row {
+    gap: 0.9rem;
+  }
+
+  .news-row-photo {
+    order: -1;
   }
 
   .lead-feature {

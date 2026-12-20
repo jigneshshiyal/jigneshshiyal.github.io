@@ -1,5 +1,5 @@
 /* ============================================================================
-   The Morning Dispatch — Human-Edited Newspaper & Interactive Month Calendar
+   The Morning Dispatch — Clean Classic Newspaper Renderer + Month Calendar
    Reads data/news/index.json & data/news/YYYY-MM-DD.json (zero dependencies)
    ============================================================================ */
 
@@ -17,7 +17,7 @@
     editionMap: {},
     current: null,
     calYear: 2026,
-    calMonth: 11, // 0-indexed (11 = December)
+    calMonth: 11,
   };
 
   function esc(str) {
@@ -66,7 +66,7 @@
 
     var footerCopy = document.getElementById("footer-copy");
     if (footerCopy) {
-      footerCopy.textContent = "\u00A9 " + new Date().getFullYear() + " " + p.name + " \u00B7 Morning Dispatch updated daily at 8:30 AM IST.";
+      footerCopy.textContent = "\u00A9 " + new Date().getFullYear() + " " + p.name + " \u00B7 Daily News updated every morning at 8:30 AM IST.";
     }
     var footerLinks = document.getElementById("footer-links");
     if (footerLinks && p.socials) {
@@ -114,7 +114,6 @@
     });
   }
 
-  /* Interactive Month Calendar Widget (Replaces Dropdown) ----------------- */
   function setupCalendarDialog() {
     if (!calDialog) return;
     if (calClose) {
@@ -167,7 +166,7 @@
       "  </div>" +
       '  <div class="cal-weekdays" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>' +
       '  <div class="cal-days">' + cells.join("") + "</div>" +
-      '  <div class="cal-legend"><span>Highlighted dates have published editions</span><span class="news-mono">' + state.editions.length + " total</span></div>" +
+      '  <div class="cal-legend"><span>Click any highlighted date to read that day\u2019s paper</span><span class="news-mono">' + state.editions.length + " issues</span></div>" +
       "</div>";
 
     document.getElementById("cal-prev").addEventListener("click", function () {
@@ -189,7 +188,7 @@
     });
   }
 
-  /* Render Editorial Newspaper Edition ------------------------------------ */
+  /* Render Normal Clean Newspaper ----------------------------------------- */
   function renderEdition() {
     var ed = state.current;
     if (!ed || !root) return;
@@ -197,7 +196,6 @@
     var lead = ed.lead_article || ed.lead_story || {};
     var articles = ed.articles || ed.stories || [];
     var papers = ed.papers || [];
-    var citations = ed.citations || [];
 
     var leadImgHtml = lead.image
       ? '<a class="lead-photo-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' +
@@ -205,63 +203,58 @@
         "</a>"
       : "";
 
+    var leadSummary = (lead.summary || lead.eli5 || "").trim();
+
     var articlesHtml = articles.map(function (a) {
+      var href = a.url || (a.citations && a.citations[0] && a.citations[0].url) || "#";
+      var source = a.source || (a.citations && a.citations[0] && a.citations[0].source) || "Source";
+      var summary = (a.summary || a.eli5 || "").trim();
       var photo = a.image
-        ? '<a class="article-photo-wrap" href="' + esc(safeUrl(a.url)) + '" target="_blank" rel="noopener noreferrer">' +
-          '<img src="' + esc(safeUrl(a.image)) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.closest(\'.article-photo-wrap\').remove();">' +
+        ? '<a class="news-row-photo" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' +
+          '<img src="' + esc(safeUrl(a.image)) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.closest(\'.news-row-photo\').remove();this.closest(\'.news-row\').classList.add(\'no-photo\');">' +
           "</a>"
         : "";
-      var summary = a.summary || a.eli5 || "";
-      var note = a.funny_note || a.funny_take || "";
-      var source = a.source || (a.citations && a.citations[0] && a.citations[0].source) || "Read article";
-      var href = a.url || (a.citations && a.citations[0] && a.citations[0].url) || "#";
 
       return (
-        '<article class="article-card">' +
+        '<article class="news-row ' + (a.image ? "" : "no-photo") + '">' +
+        '  <div class="news-row-content">' +
+        '    <div class="story-meta"><span class="story-meta-cat">' + esc(a.category || "Tech") + '</span><span>&middot;</span><span>' + esc(source) + "</span></div>" +
+        '    <h3 class="article-title"><a href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' + esc(a.title) + "</a></h3>" +
+        '    <p class="article-summary">' + esc(summary) + "</p>" +
+        '    <a class="read-source-link" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">Read full article (' + esc(source) + ") &#8599;</a>" +
+        "  </div>" +
         photo +
-        '<div class="story-meta"><span class="story-meta-cat">' + esc(a.category || "Tech") + '</span><span>&middot;</span><span>' + esc(source) + "</span></div>" +
-        '<h3 class="article-title"><a href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' + esc(a.title) + "</a></h3>" +
-        '<p class="article-summary">' + esc(summary) + "</p>" +
-        (note ? '<p class="human-aside">' + esc(note) + "</p>" : "") +
-        '<a class="read-source-link" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">Read at ' + esc(source) + " &#8599;</a>" +
         "</article>"
       );
     }).join("");
 
     var papersHtml = papers.length
-      ? '<section class="papers-section" aria-label="Interesting Research Papers">' +
-        '  <div class="section-bar">' +
-        '    <h2>Interesting Papers, Plain English</h2>' +
-        '    <span class="news-mono">No 40-page PDF required</span>' +
-        "  </div>" +
-        '  <div class="papers-grid">' +
+      ? '<section class="papers-list-section" aria-label="Interesting Research Papers">' +
+        '  <div class="section-bar"><h2>Research Papers</h2><span class="news-mono">Plain-English summaries</span></div>' +
         papers.map(function (p) {
-          var pImg = p.image
-            ? '<a class="paper-thumb" href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">' +
-              '<img src="' + esc(safeUrl(p.image)) + '" alt="' + esc(p.title) + '" loading="lazy" onerror="this.closest(\'.paper-thumb\').remove();">' +
+          var pPhoto = p.image
+            ? '<a class="news-row-photo" href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">' +
+              '<img src="' + esc(safeUrl(p.image)) + '" alt="' + esc(p.title) + '" loading="lazy" onerror="this.closest(\'.news-row-photo\').remove();this.closest(\'.news-row\').classList.add(\'no-photo\');">' +
               "</a>"
             : "";
+          var summary = (p.plain_english || p.summary || "").trim();
           return (
-            '<article class="paper-card">' +
-            pImg +
-            '<div class="story-meta"><span class="story-meta-cat">Paper</span><span>&middot;</span><span>' + esc(p.source || "Research") + "</span></div>" +
-            '<h3 class="paper-title"><a href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(p.title) + "</a></h3>" +
-            '<p class="paper-plain">' + esc(p.plain_english || p.summary || "") + "</p>" +
-            (p.why_interesting ? '<p class="human-aside" style="margin-bottom:0.35rem">' + esc(p.why_interesting) + "</p>" : "") +
-            '<div class="paper-links">' +
-            '  <a class="read-source-link" href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">Read Paper Summary &#8599;</a>' +
-               (p.arxiv_url && p.arxiv_url !== p.url ? '<a class="read-source-link" href="' + esc(safeUrl(p.arxiv_url)) + '" target="_blank" rel="noopener noreferrer">arXiv &#8599;</a>' : "") +
-            "</div>" +
+            '<article class="news-row ' + (p.image ? "" : "no-photo") + '">' +
+            '  <div class="news-row-content">' +
+            '    <div class="story-meta"><span class="story-meta-cat">Paper</span><span>&middot;</span><span>' + esc(p.source || "Research") + "</span></div>" +
+            '    <h3 class="article-title"><a href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(p.title) + "</a></h3>" +
+            '    <p class="article-summary">' + esc(summary) + "</p>" +
+            '    <div class="paper-links">' +
+            '      <a class="read-source-link" href="' + esc(safeUrl(p.url)) + '" target="_blank" rel="noopener noreferrer">Read Paper &#8599;</a>' +
+                   (p.arxiv_url && p.arxiv_url !== p.url ? '<a class="read-source-link" href="' + esc(safeUrl(p.arxiv_url)) + '" target="_blank" rel="noopener noreferrer">arXiv &#8599;</a>' : "") +
+            "    </div>" +
+            "  </div>" +
+            pPhoto +
             "</article>"
           );
         }).join("") +
-        "  </div>" +
         "</section>"
       : "";
-
-    var sourcesHtml = citations.map(function (c) {
-      return '<a href="' + esc(safeUrl(c.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(c.source) + ": " + esc(c.title) + " &#8599;</a>";
-    }).join("");
 
     root.innerHTML =
       '<section class="paper-masthead">' +
@@ -269,9 +262,7 @@
       '    <div class="masthead-dateline">' +
       '      <span>' + esc(formatFullDate(ed.date)) + "</span>" +
       '      <span class="masthead-sep">&middot;</span>' +
-      '      <span>Issue No. ' + esc(ed.issue_num || 1) + "</span>" +
-      '      <span class="masthead-sep">&middot;</span>' +
-      '      <span>8:30 AM IST</span>' +
+      '      <span>Edition #' + esc(ed.issue_num || 1) + "</span>" +
       "    </div>" +
       '    <button type="button" class="calendar-trigger" id="open-calendar-btn">' +
       '      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>' +
@@ -279,34 +270,27 @@
       "    </button>" +
       "  </div>" +
       '  <div class="masthead-center">' +
-      '    <h1 class="masthead-name">The Morning Dispatch</h1>' +
-      '    <p class="masthead-deck">' + esc(ed.subhead || "Curated tech, products, and interesting research — written simply with a touch of humor.") + "</p>" +
-           (ed.editor_note ? '<p class="editor-note">\u201C' + esc(ed.editor_note) + "\u201D</p>" : "") +
+      '    <h1 class="masthead-name">Daily News</h1>' +
+      '    <p class="masthead-deck">Technology, products, and interesting research papers — summarized simply every morning at 8:30 AM IST.</p>' +
       "  </div>" +
       "</section>" +
 
-      '<section class="lead-feature ' + (lead.image ? "" : "no-photo") + '" aria-label="Lead story">' +
+      '<section class="lead-feature ' + (lead.image ? "" : "no-photo") + '" aria-label="Top story">' +
       leadImgHtml +
       '  <div>' +
-      '    <div class="story-meta"><span class="story-meta-cat">Front Page &middot; ' + esc(lead.category || "Tech") + '</span><span>&middot;</span><span>' + esc(lead.source || "Featured") + "</span></div>" +
+      '    <div class="story-meta"><span class="story-meta-cat">Top Story &middot; ' + esc(lead.category || "Tech") + '</span><span>&middot;</span><span>' + esc(lead.source || "Source") + "</span></div>" +
       '    <h2 class="lead-title"><a href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(lead.title || ed.headline) + "</a></h2>" +
-      '    <p class="lead-summary">' + esc(lead.summary || lead.eli5 || "") + "</p>" +
-           (lead.funny_note ? '<p class="human-aside">' + esc(lead.funny_note) + "</p>" : "") +
-      '    <a class="read-source-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">Read full article at ' + esc(lead.source || "source") + " &#8599;</a>" +
+      '    <p class="lead-summary">' + esc(leadSummary) + "</p>" +
+      '    <a class="read-source-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">Read full article (' + esc(lead.source || "source") + ") &#8599;</a>" +
       "  </div>" +
       "</section>" +
 
-      '<section aria-label="More stories">' +
-      '  <div class="section-bar"><h2>Also Worth Your Coffee</h2><span class="news-mono">Tech &amp; product highlights</span></div>' +
-      '  <div class="articles-grid">' + articlesHtml + "</div>" +
+      '<section class="news-list-section" aria-label="Latest stories">' +
+      '  <div class="section-bar"><h2>Latest Stories</h2><span class="news-mono">' + articles.length + " articles</span></div>" +
+      articlesHtml +
       "</section>" +
 
-      papersHtml +
-
-      '<section class="sources-footer" aria-label="Original sources">' +
-      '  <span class="news-mono">ORIGINAL SOURCES &amp; CITATIONS</span>' +
-      '  <div class="sources-inline">' + sourcesHtml + "</div>" +
-      "</section>";
+      papersHtml;
 
     var calBtn = document.getElementById("open-calendar-btn");
     if (calBtn && calDialog) {
@@ -361,7 +345,7 @@
         loadEdition(chosen);
       })
       .catch(function (err) {
-        root.innerHTML = '<div class="papers-section"><h2>The Morning Dispatch</h2><p>' + esc(err.message) + "</p></div>";
+        root.innerHTML = '<div class="papers-section"><h2>Daily News</h2><p>' + esc(err.message) + "</p></div>";
       });
   }
 
