@@ -1,0 +1,703 @@
+/* ============================================================================
+   The 8:30 AM AI Brief — Editorial Newspaper Stylesheet
+   Extends jigneshshiyal.github.io design tokens seamlessly
+   ============================================================================ */
+
+:root {
+  color-scheme: light dark;
+  accent-color: var(--accent);
+  --panic-low: #0f766e;
+  --panic-mid: #d97706;
+  --panic-high: #dc2626;
+  --panic-bg: rgba(15, 118, 110, 0.09);
+  --panic-border: rgba(15, 118, 110, 0.28);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --panic-low: #2dd4bf;
+  --panic-mid: #38bdf8;
+  --panic-high: #2dd4bf;
+  --panic-bg: rgba(45, 212, 191, 0.12);
+  --panic-border: rgba(45, 212, 191, 0.3);
+}
+
+.news-main {
+  padding: 2.25rem 0 5rem;
+  min-height: 70vh;
+}
+
+.news-mono {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+}
+
+/* Masthead ---------------------------------------------------------------- */
+
+.newspaper-masthead {
+  border-top: 3px solid var(--text);
+  border-bottom: 1px solid var(--border-strong);
+  padding: 1.5rem 0 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.masthead-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.15rem;
+}
+
+.masthead-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.edition-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.edition-pill .live-pulse {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.panic-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.24rem 0.7rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  background: var(--panic-bg);
+  color: var(--accent);
+  border: 1px solid var(--panic-border);
+}
+
+.archive-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.archive-select {
+  appearance: auto;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.masthead-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.masthead-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 4.6vw, 3.35rem);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.masthead-tagline {
+  margin: 0.45rem 0 0;
+  color: var(--text-secondary);
+  max-width: 60ch;
+  font-size: 0.96rem;
+}
+
+.panic-gauge {
+  min-width: 210px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 0.95rem;
+}
+
+.panic-gauge-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  margin-bottom: 0.4rem;
+}
+
+.panic-bar-track {
+  height: 7px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  overflow: hidden;
+  margin-bottom: 0.35rem;
+}
+
+.panic-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--panic-low), var(--panic-mid), var(--panic-high));
+}
+
+.panic-caption {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Filter Bar -------------------------------------------------------------- */
+
+.news-filter-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 0.45rem;
+  padding-bottom: 0.35rem;
+  margin-bottom: 1.75rem;
+}
+
+.news-filter-btn {
+  flex: none;
+  background: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.38rem 0.9rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.news-filter-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.news-filter-btn[aria-pressed="true"] {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+
+/* Front Page Hero --------------------------------------------------------- */
+
+.front-page-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.95fr;
+  gap: 1.5rem;
+  align-items: stretch;
+  margin-bottom: 2rem;
+}
+
+.lead-story-card,
+.meme-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.65rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.lead-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 0.65rem;
+}
+
+.lead-headline {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.85rem;
+}
+
+.lead-summary {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0 0 1rem;
+}
+
+.why-scary-box {
+  background: var(--bg-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 0.85rem 1rem;
+  margin: 0.35rem 0 1.15rem;
+}
+
+.why-scary-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 0.25rem;
+}
+
+.why-scary-box p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+.citation-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.citation-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  background: var(--bg-subtle);
+  color: var(--text);
+  border: 1px solid var(--border);
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.citation-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Meme of the Morning ----------------------------------------------------- */
+
+.meme-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.meme-frame-btn {
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  border-radius: var(--radius-md);
+  padding: 0;
+  overflow: hidden;
+  width: 100%;
+  cursor: zoom-in;
+  position: relative;
+}
+
+.meme-frame-btn img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.meme-frame-btn:hover img {
+  transform: scale(1.02);
+}
+
+.meme-caption {
+  margin: 0.85rem 0 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.meme-subcaption {
+  margin: 0.25rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* 30-Second Brain Download ------------------------------------------------ */
+
+.tldr-strip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 2.25rem;
+}
+
+.section-kicker-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-kicker-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.tldr-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tldr-item {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1rem;
+}
+
+.tldr-num {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+.tldr-item p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+/* Tech Drops Grid --------------------------------------------------------- */
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+  margin-bottom: 2.5rem;
+}
+
+.story-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.story-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.story-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.story-cat {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+}
+
+.story-title {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.story-eli5 {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.story-funny {
+  margin: 0;
+  padding: 0.7rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--text);
+}
+
+.story-thumb-btn {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  padding: 0;
+  background: var(--bg-subtle);
+  cursor: zoom-in;
+}
+
+.story-thumb-btn img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Street Fight & Tool Spotlight ------------------------------------------ */
+
+.lower-split {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 1.4rem;
+  margin-bottom: 2.5rem;
+}
+
+.street-fight-card,
+.tool-card,
+.receipts-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+.quote-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.dev-quote {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.dev-quote blockquote {
+  margin: 0 0 0.45rem;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+.dev-quote footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.dev-quote a {
+  color: var(--accent);
+}
+
+.tool-name {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  margin: 0.35rem 0 0.5rem;
+}
+
+.tool-desc {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  margin: 0 0 1rem;
+}
+
+/* Receipts & Verified Citations ------------------------------------------- */
+
+.receipts-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1.5rem;
+}
+
+.receipts-list li {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.receipts-list a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Homepage Preview Banner (used in index.html) ---------------------------- */
+
+.daily-brief-banner {
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.15rem 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.daily-brief-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  max-width: 68ch;
+}
+
+.daily-brief-banner-title {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Native Light-Dismiss Dialog -------------------------------------------- */
+
+.news-dialog {
+  max-width: min(820px, 92vw);
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-md);
+}
+
+.news-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(3px);
+}
+
+.news-dialog-inner {
+  padding: 1.15rem 1.25rem 1.35rem;
+}
+
+.news-dialog-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.news-dialog-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.news-dialog-figure {
+  margin: 0;
+}
+
+.news-dialog-figure img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+}
+
+.news-dialog-figure figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Responsive -------------------------------------------------------------- */
+
+@media (max-width: 860px) {
+  .front-page-grid,
+  .lower-split,
+  .stories-grid,
+  .tldr-grid,
+  .receipts-list {
+    grid-template-columns: 1fr;
+  }
+
+  .news-main {
+    padding: 1.25rem 0 3.5rem;
+  }
+
+  .lead-story-card,
+  .meme-card,
+  .story-card,
+  .tldr-strip,
+  .street-fight-card,
+  .tool-card,
+  .receipts-card {
+    padding: 1.1rem;
+    border-radius: var(--radius-md);
+  }
+
+  .panic-gauge {
+    width: 100%;
+  }
+
+  .archive-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .archive-select {
+    flex: 1;
+    min-height: 38px;
+    font-size: 0.85rem;
+  }
+
+  .news-filter-btn {
+    min-height: 38px;
+    padding: 0.42rem 0.95rem;
+  }
+}
