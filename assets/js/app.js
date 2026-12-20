@@ -341,7 +341,7 @@
     });
   }
 
-  /* 9. Live AI Daily Newspaper Preview Strip -------------------------------- */
+  /* 9. Live Daily Newspaper Preview Card on Homepage ----------------------- */
   var briefMount = document.getElementById("daily-brief-mount");
   if (briefMount) {
     fetch("data/news/index.json?v=" + Date.now())
@@ -349,18 +349,19 @@
       .then(function (idx) {
         if (!idx || !idx.editions || !idx.editions.length) return;
         var latest = idx.editions[0];
+        var thumb = latest.image
+          ? '<a class="home-news-thumb" href="news.html"><img src="' + escapeHtml(latest.image) + '" alt="' + escapeHtml(latest.headline) + '" loading="lazy" onerror="this.closest(\'.home-news-thumb\').remove();this.closest(\'.home-news-card\').classList.add(\'no-photo\');"></a>'
+          : "";
         briefMount.innerHTML =
-          '<div class="daily-brief-banner">' +
-          '  <div class="daily-brief-banner-copy">' +
-          '    <div class="masthead-badges">' +
-          '      <span class="edition-pill"><span class="live-pulse" aria-hidden="true"></span>8:30 AM AI DAILY</span>' +
-          '      <span class="news-mono">Issue #' + escapeHtml(latest.issue_num) + ' \u00B7 ' + escapeHtml(formatDate(latest.date)) + '</span>' +
-          '      <span class="panic-pill">HYPE ' + escapeHtml(latest.panic_level) + '/10</span>' +
-          '    </div>' +
-          '    <h3 class="daily-brief-banner-title">' + escapeHtml(latest.headline) + '</h3>' +
+          '<article class="home-news-card ' + (latest.image ? "" : "no-photo") + '">' +
+          thumb +
+          '  <div class="home-news-body">' +
+          '    <div class="story-meta" style="margin-bottom:0"><span class="story-meta-cat">The Morning Dispatch</span><span>&middot;</span><span>' + escapeHtml(formatDate(latest.date)) + '</span><span>&middot;</span><span>Daily at 8:30 AM IST</span></div>' +
+          '    <h3 class="home-news-title"><a href="news.html">' + escapeHtml(latest.headline) + '</a></h3>' +
+          '    <p class="home-news-desc">' + escapeHtml(latest.subhead || "Curated tech, product stories, and interesting research explained simply.") + '</p>' +
+          '    <div style="margin-top:0.25rem"><a href="news.html" class="read-source-link">Read Today\u2019s Newspaper &amp; Calendar &rarr;</a></div>' +
           '  </div>' +
-          '  <a href="news.html" class="btn btn-primary">Read Today\u2019s AI Newspaper &rarr;</a>' +
-          '</div>';
+          '</article>';
       })
       .catch(function () {});
   }

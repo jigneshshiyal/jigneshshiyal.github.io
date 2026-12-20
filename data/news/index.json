@@ -1,12 +1,14 @@
 {
-  "updated_at": "2026-12-20T18:50:51Z",
+  "updated_at": "2026-12-20T19:00:00Z",
   "editions": [
     {
       "date": "2026-12-20",
       "issue_num": 1,
-      "headline": "LLMs Just Became Your New Favorite Zip File",
-      "panic_level": 7,
-      "panic_label": "Peak shipping energy — brew a second cup and open a PR"
+      "headline": "Go Sets Ground Rules for Coding with AI—Plus Navajo Silicon & 38-Year-Old GIFs",
+      "subhead": "The most interesting tech, product, and research stories of the day—explained simply with a smile for builders and curious readers alike.",
+      "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+      "article_count": 5,
+      "paper_count": 2
     }
   ]
 }

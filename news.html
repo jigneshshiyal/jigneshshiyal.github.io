@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>AI Daily (8:30 AM) — Jignesh Shiyal</title>
-  <meta name="description" content="The 8:30 AM IST Daily AI Tech Newspaper: funny, dead-simple, meme-packed, and 100% cited tech breakthroughs from Hacker News, Reddit, TechCrunch, and arXiv.">
+  <title>Daily News — Jignesh Shiyal</title>
+  <meta name="description" content="A daily curated newspaper of the most interesting tech, AI product stories, and research papers — written simply with a touch of humor for technical and non-technical readers.">
   <meta name="theme-color" content="#faf9f6">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="The 8:30 AM AI Brief — Jignesh Shiyal">
-  <meta property="og:description" content="Daily 8:30 AM IST AI tech newspaper — simple, sharp, funny, with memes and verified citations.">
+  <meta property="og:title" content="The Morning Dispatch — Daily Tech & AI News by Jignesh Shiyal">
+  <meta property="og:description" content="Curated tech, product launches, and interesting papers explained simply every morning at 8:30 AM IST.">
   <meta property="og:url" content="https://jigneshshiyal.github.io/news.html">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
@@ -49,7 +49,7 @@
         <a href="index.html#projects" class="nav-link">Projects</a>
         <a href="index.html#skills" class="nav-link">Skills</a>
         <a href="blog.html" class="nav-link">Writing</a>
-        <a href="news.html" class="nav-link is-active" aria-current="page">AI Daily</a>
+        <a href="news.html" class="nav-link is-active" aria-current="page">Daily News</a>
         <a href="index.html#contact" class="nav-link">Contact</a>
       </nav>
 
@@ -77,23 +77,18 @@
 
   <main id="main" class="news-main">
     <div class="container" id="news-root">
-      <div class="news-loading" role="status" aria-live="polite">
-        <p class="news-mono">Printing today's 8:30 AM IST AI edition...</p>
-      </div>
+      <p class="news-mono">Loading today's edition...</p>
     </div>
   </main>
 
-  <!-- Native light-dismiss modal for full-size memes & editorial art -->
-  <dialog id="meme-dialog" class="news-dialog" closedby="any" aria-labelledby="meme-dialog-title">
+  <!-- Native Light-Dismiss Calendar Dialog for Browsing Past Editions -->
+  <dialog id="calendar-dialog" class="news-dialog calendar-dialog" closedby="any" aria-labelledby="calendar-dialog-title">
     <div class="news-dialog-inner">
       <div class="news-dialog-head">
-        <h2 id="meme-dialog-title" class="news-dialog-title">Editorial Visual</h2>
-        <button type="button" class="icon-btn" id="meme-dialog-close" aria-label="Close visual preview">&times;</button>
+        <h2 id="calendar-dialog-title" class="news-dialog-title">Browse Editions by Date</h2>
+        <button type="button" class="icon-btn" id="calendar-dialog-close" aria-label="Close calendar">&times;</button>
       </div>
-      <figure class="news-dialog-figure">
-        <img id="meme-dialog-img" src="" alt="">
-        <figcaption id="meme-dialog-caption"></figcaption>
-      </figure>
+      <div id="calendar-widget"></div>
     </div>
   </dialog>
 

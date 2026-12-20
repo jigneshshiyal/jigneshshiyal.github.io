@@ -1,144 +1,111 @@
 {
-  "headline": "LLMs Just Became Your New Favorite Zip File",
-  "subhead": "Faster lossless compression, self-improving search agents, and Go maintainers surviving the AI pull-request wave.",
-  "panic_level": 7,
-  "panic_label": "Peak shipping energy — brew a second cup and open a PR",
-  "brain_download": [
-    "Voyage AI showed how to do lossless compression with LLMs way faster than before.",
-    "The Go team published new guidance on handling open-source contributions in the LLM era.",
-    "New benchmarks are testing lab agents (FEAL) and 3D embodied problem-solving (Flint)."
-  ],
-  "lead_story": {
-    "title": "Way faster lossless compression with LLMs",
-    "category": "Models",
-    "eli5": "Language models are great at predicting the next token, which also makes them great at shrinking files without losing a single bit. Voyage AI shared a method that speeds up LLM-based lossless compression dramatically. Now your neural net can moonlight as a supercharged zip utility.",
-    "why_it_matters": "Smaller files and faster compression mean cheaper storage and quicker data pipelines. It is a neat reminder that next-token prediction is secretly a universal Swiss Army knife for systems engineering.",
-    "citations": [
-      {
-        "source": "Voyage AI Blog",
-        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
-      },
-      {
-        "source": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50913660"
-      }
-    ]
+  "headline": "Go Sets Ground Rules for Coding with AI—Plus Navajo Silicon & 38-Year-Old GIFs",
+  "subhead": "The most interesting tech, product, and research stories of the day—explained simply with a smile for builders and curious readers alike.",
+  "editor_note": "Good morning—grab your coffee. Today we have Go's new playbook for AI-assisted code, a Navajo rug woven like an actual computer chip, faster LLM file compression, and a paper that turns 3 vacation photos into a walkable 360° world.",
+  "lead_article": {
+    "title": "Go Sets Ground Rules for Contributions in the LLM Era",
+    "category": "Tools",
+    "source": "go.dev",
+    "url": "https://go.dev/blog/llm-era",
+    "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+    "summary": "The Go team published official guidance on how AI-assisted code fits into the project's famously strict review process. Maintainers aren't banning LLMs outright, but they are reminding contributors that a human still has to understand, test, and own every line they submit.",
+    "funny_note": "In other words, 'my chatbot wrote it' is still not a valid defense in a Go code review."
   },
-  "meme_of_the_day": {
-    "title": "WinRAR Finally Has Competition",
-    "caption": "Your over-caffeinated LLM assistant at 8:30 AM turning a 100GB dataset into a pocket zip drive:",
-    "punchline": "\"Still free to try, still nobody paid for the WinRAR license.\"",
-    "image": "assets/news/2026-12-20-meme.jpg"
-  },
-  "stories": [
+  "articles": [
     {
-      "title": "Go Contributions in the LLM Era",
+      "title": "Way Faster Lossless Compression Using LLMs",
+      "category": "Models",
+      "source": "blog.voyageai.com",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "image": "",
+      "summary": "Voyage AI demonstrated a much faster way to use large language models for lossless data compression, tackling the speed bottleneck that usually keeps neural compressors stuck in academic demos. Because predicting the next token is mathematically tied to compressing data, speeding up inference brings LLM-powered compression closer to practical engineering workloads.",
+      "funny_note": "Finally, a way to make a 70-gigabyte model feel useful for shrinking a 2-megabyte text file."
+    },
+    {
+      "title": "The Brilliant Computer Chip Pattern Inside a Diné Weaving",
+      "category": "Infra",
+      "source": "righto.com",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sRBToQNIOzcdzkT_zvQvX-Cc-NQwNP706SX1jCeCjx-FZyYx0MrwvV-Acl9yhivLBmZ_Q2D3WNhIcVrqcfiH6evNzFcc6uyDbiDi5pkT5ohP_QKE00U_E2A-BRxnf5wCLfjluL2BY=w1200-h630-p-k-no-nu",
+      "summary": "Hardware historian Ken Shirriff examines a remarkable Diné (Navajo) rug whose intricate geometric design mirrors the actual silicon layout of an LM100 voltage regulator chip. The post traces how weavers at Fairchild Semiconductor's Shiprock plant bridged traditional textile artistry and early semiconductor manufacturing.",
+      "funny_note": "It's probably the only integrated circuit in history that also looks great on a living room wall."
+    },
+    {
+      "title": "Supergif Rethinks GIF Compression 38 Years Later",
       "category": "Tools",
-      "read_time": "45s",
-      "eli5": "The Go team wrote about how open-source contributions are changing now that developers use LLMs to write code. With 533 points on Hacker News, builders are swapping notes on keeping code reviews fast and high-quality.",
-      "funny_take": "Go finally has a bigger enemy than unused imports: overly enthusiastic AI-generated boilerplate.",
-      "citations": [
-        {
-          "source": "Go Blog",
-          "url": "https://go.dev/blog/llm-era",
-          "points": "533 pts"
-        },
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": "533 pts"
-        }
-      ],
-      "image": "assets/news/2026-12-20-story-1.svg"
+      "source": "github.com",
+      "url": "https://github.com/jordanful/supergif",
+      "image": "https://opengraph.githubassets.com/0d933f795b1eaaffa2c6bb761c02e0fa79fd318d4062a24f4aa71ced9fd7faf9/jordanful/supergif",
+      "summary": "Nearly four decades after the GIF format debuted, a new open-source project called Supergif takes a fresh swing at shrinking animated GIFs without breaking compatibility. By applying modern optimization tricks to an ancient 256-color spec, it squeezes out much smaller files that still play everywhere.",
+      "funny_note": "We still can't agree on how to pronounce GIF, but at least we can make it load faster."
     },
     {
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "category": "Agents",
-      "read_time": "40s",
-      "eli5": "AI agents are starting to help scientists form hypotheses, design experiments, and even run lab gear. FEAL is the first exam built to test whether these lab agents actually know what they are doing.",
-      "funny_take": "Finally, a standardized test where failing means knocking over a virtual beaker instead of a real one.",
-      "citations": [
-        {
-          "source": "Hugging Face Papers",
-          "url": "https://huggingface.co/papers/2612.25628",
-          "points": "52 upvotes"
-        }
-      ],
-      "image": "assets/news/2026-12-20-story-2.svg"
-    },
-    {
-      "title": "Self-Improving Search Agents via Policy-Guided Task Synthesis",
-      "category": "Agents",
-      "read_time": "45s",
-      "eli5": "Researchers trained search agents to get better on their own by generating new practice tasks. The post-training helps agents remember clues across long searches, pick smarter queries, and know when they actually have enough evidence.",
-      "funny_take": "Still waiting for an agent that can remember why I opened 47 browser tabs at 2 AM.",
-      "citations": [
-        {
-          "source": "Hugging Face Papers",
-          "url": "https://huggingface.co/papers/2612.28290",
-          "points": "12 upvotes"
-        }
-      ]
-    },
-    {
-      "title": "Benchmarking Embodied Fluid Intelligence with Flint",
-      "category": "Research",
-      "read_time": "40s",
-      "eli5": "Researchers introduced Flint, a benchmark of 283 physical puzzles in immersive 3D environments. It tests how well an AI can figure out an unfamiliar world from a first-person view and use what it sees to solve problems.",
-      "funny_take": "Basically Portal for AI models, minus the sarcastic robot narrating your every mistake.",
-      "citations": [
-        {
-          "source": "Hugging Face Papers",
-          "url": "https://huggingface.co/papers/2612.29393",
-          "points": "10 upvotes"
-        }
-      ]
+      "title": "Anthropic Expands Safeguards on AI Research",
+      "category": "Product",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "summary": "Anthropic announced a broader set of safeguards governing how it evaluates and publishes frontier AI research, drawing intense scrutiny across the developer community. The move centers on tightening pre-release review and access controls around sensitive capabilities rather than defaulting to open publication. With over 800 comments on Hacker News alone, the announcement has reopened the core tension between responsible disclosure and transparent scientific progress.",
+      "funny_note": "Nothing unites 814 engineers on a Sunday quite like a blog post about what they're not allowed to read yet."
     }
   ],
-  "street_fight": [
+  "papers": [
     {
-      "community": "Hacker News",
-      "quote": "Devs debating whether LLM-assisted pull requests are a superpower for open source or just a very polite way to DDOS maintainers.",
-      "url": "https://news.ycombinator.com/item?id=50905666"
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.23707",
+      "arxiv_url": "https://arxiv.org/abs/2612.23707",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23707.png",
+      "plain_english": "AI models are good at saying no to an obviously harmful one-line prompt, but they often slip up when a user gradually steers the conversation over several turns. This paper trains models using live self-play—where an attacker AI and defender AI spar back and forth—so safety training keeps up instead of going stale on static datasets.",
+      "why_interesting": "It turns out the best way to teach a chatbot street smarts is to make it argue with itself all day."
     },
     {
-      "community": "Hacker News",
-      "quote": "Compression nerds and ML engineers bonding over how fast you can squeeze bytes out of a language model before your GPU fans take flight.",
-      "url": "https://news.ycombinator.com/item?id=50913660"
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "source": "Hugging Face Papers",
+      "url": "https://huggingface.co/papers/2612.22924",
+      "arxiv_url": "https://arxiv.org/abs/2612.22924",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22924.png",
+      "plain_english": "Given just a handful of ordinary photos of a place, Surround generates a full 360-degree video where you can freely move the camera around the scene. By anchoring the video generator to a persistent 3D representation, it avoids the narrow tunnel vision and melting walls that usually plague AI-generated scenes.",
+      "why_interesting": "Give it three vacation snapshots and it basically builds you a tiny holodeck to walk around in."
     }
   ],
-  "tool_of_the_day": {
-    "name": "Flint (Embodied Fluid Intelligence Benchmark)",
-    "why": "283 first-person 3D physical puzzles to test whether your multimodal model can actually reason in space instead of just writing haikus.",
-    "url": "https://huggingface.co/papers/2612.29393"
-  },
   "date": "2026-12-20",
   "issue_num": 1,
   "citations": [
     {
-      "source": "Voyage AI / Hacker News",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
-    },
-    {
-      "source": "Go Blog / Hacker News",
-      "title": "Go Contributions in the LLM Era",
+      "source": "go.dev",
+      "title": "Go Sets Ground Rules for Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era"
     },
     {
-      "source": "Hugging Face Papers",
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://huggingface.co/papers/2612.25628"
+      "source": "blog.voyageai.com",
+      "title": "Way Faster Lossless Compression Using LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+    },
+    {
+      "source": "righto.com",
+      "title": "The Brilliant Computer Chip Pattern Inside a Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+    },
+    {
+      "source": "github.com",
+      "title": "Supergif Rethinks GIF Compression 38 Years Later",
+      "url": "https://github.com/jordanful/supergif"
+    },
+    {
+      "source": "anthropic.com",
+      "title": "Anthropic Expands Safeguards on AI Research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     },
     {
       "source": "Hugging Face Papers",
-      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-      "url": "https://huggingface.co/papers/2612.28290"
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "url": "https://huggingface.co/papers/2612.23707"
     },
     {
       "source": "Hugging Face Papers",
-      "title": "Benchmarking Embodied Fluid Intelligence with Flint",
-      "url": "https://huggingface.co/papers/2612.29393"
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "url": "https://huggingface.co/papers/2612.22924"
     }
   ]
 }
