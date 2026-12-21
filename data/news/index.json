@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T07:40:22Z",
+  "updated_at": "2026-12-21T07:41:05Z",
   "editions": [
     {
       "date": "2026-12-21",
       "issue_num": 2,
-      "headline": "Developer Finds a Live Feed Exposing Everyone's Gemini Chat Titles",
-      "subhead": "Today's edition covers a surprising Gemini privacy hiccup, new model architecture notes, developer debates around Anthropic, and five fresh research papers.",
-      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
-      "reddit_count": 12,
-      "hn_count": 0,
-      "article_count": 16,
+      "headline": "Safeguards, Strange Side Projects, and High-Stakes Math",
+      "subhead": "Anthropic tightens its rules on AI research, OpenAI reports both a Millennium Prize claim and an unexpectedly poetic internal model, and builders keep pushing hardware and software to odd new extremes.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "reddit_count": 24,
+      "hn_count": 12,
+      "article_count": 14,
       "paper_count": 5
     },
     {
