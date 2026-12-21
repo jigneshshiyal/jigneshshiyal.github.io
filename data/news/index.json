@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20T19:09:08Z",
+  "updated_at": "2026-12-21T07:40:22Z",
   "editions": [
+    {
+      "date": "2026-12-21",
+      "issue_num": 2,
+      "headline": "Developer Finds a Live Feed Exposing Everyone's Gemini Chat Titles",
+      "subhead": "Today's edition covers a surprising Gemini privacy hiccup, new model architecture notes, developer debates around Anthropic, and five fresh research papers.",
+      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+      "reddit_count": 12,
+      "hn_count": 0,
+      "article_count": 16,
+      "paper_count": 5
+    },
     {
       "date": "2026-12-20",
       "issue_num": 1,

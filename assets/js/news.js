@@ -1,6 +1,11 @@
 /* ============================================================================
-   Daily News — Clean Normal Newspaper + Dedicated Reddit & Subreddits + Calendar
-   Reads data/news/index.json & data/news/YYYY-MM-DD.json (zero dependencies)
+   Daily News — Clean Normal Newspaper
+   Section Order:
+     1. Reddit & Subreddits (FIRST! with Subreddit filter pills)
+     2. Hacker News (Dedicated section with points, comments & HN threads)
+     3. Tech & Product News (Top Story + Latest Articles)
+     4. Research Papers (Plain-English summaries)
+   Includes Interactive Month Calendar (zero dependencies)
    ============================================================================ */
 
 (function () {
@@ -16,8 +21,8 @@
     editions: [],
     editionMap: {},
     current: null,
-    activeCategory: "All",
     activeSubreddit: "All",
+    activeCategory: "All",
     calYear: 2026,
     calMonth: 11,
   };
@@ -194,21 +199,13 @@
     var ed = state.current;
     if (!ed || !root) return;
 
+    var allReddit = ed.reddit_posts || [];
+    var hnPosts = ed.hackernews_posts || [];
     var lead = ed.lead_article || ed.lead_story || {};
     var allArticles = ed.articles || ed.stories || [];
-    var allReddit = ed.reddit_posts || [];
     var papers = ed.papers || [];
 
-    // Categories for main news
-    var cats = ["All"];
-    allArticles.forEach(function (a) {
-      if (a.category && cats.indexOf(a.category) === -1) cats.push(a.category);
-    });
-    var visibleArticles = allArticles.filter(function (a) {
-      return state.activeCategory === "All" || a.category === state.activeCategory;
-    });
-
-    // Subreddits list for dedicated Reddit section
+    // 1. Subreddits list (FIRST SECTION!)
     var subs = ["All"];
     allReddit.forEach(function (r) {
       if (r.subreddit && subs.indexOf(r.subreddit) === -1) subs.push(r.subreddit);
@@ -217,44 +214,6 @@
       return state.activeSubreddit === "All" || r.subreddit === state.activeSubreddit;
     });
 
-    var leadImgHtml = lead.image
-      ? '<a class="lead-photo-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' +
-        '<img src="' + esc(safeUrl(lead.image)) + '" alt="' + esc(lead.title) + '" fetchpriority="high" onerror="this.closest(\'.lead-photo-link\').remove();document.querySelector(\'.lead-feature\').classList.add(\'no-photo\');">' +
-        "</a>"
-      : "";
-
-    var catPillsHtml = cats.length > 2
-      ? '<div class="section-filter-pills" role="group" aria-label="Filter stories by category">' +
-        cats.map(function (c) {
-          return '<button type="button" class="pill-btn" data-news-cat="' + esc(c) + '" aria-pressed="' + (c === state.activeCategory ? "true" : "false") + '">' + esc(c) + "</button>";
-        }).join("") +
-        "</div>"
-      : "";
-
-    var articlesHtml = visibleArticles.map(function (a) {
-      var href = a.url || (a.citations && a.citations[0] && a.citations[0].url) || "#";
-      var source = a.source || "Source";
-      var summary = (a.summary || a.eli5 || "").trim();
-      var photo = a.image
-        ? '<a class="news-row-photo" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' +
-          '<img src="' + esc(safeUrl(a.image)) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.closest(\'.news-row-photo\').remove();this.closest(\'.news-row\').classList.add(\'no-photo\');">' +
-          "</a>"
-        : "";
-
-      return (
-        '<article class="news-row ' + (a.image ? "" : "no-photo") + '">' +
-        '  <div class="news-row-content">' +
-        '    <div class="story-meta"><span class="story-meta-cat">' + esc(a.category || "Tech") + '</span><span>&middot;</span><span>' + esc(source) + "</span></div>" +
-        '    <h3 class="article-title"><a href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' + esc(a.title) + "</a></h3>" +
-        '    <p class="article-summary">' + esc(summary) + "</p>" +
-        '    <a class="read-source-link" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">Read full article (' + esc(source) + ") &#8599;</a>" +
-        "  </div>" +
-        photo +
-        "</article>"
-      );
-    }).join("");
-
-    // Dedicated Reddit & Subreddits Section
     var subPillsHtml = subs.map(function (s) {
       var label = s === "All" ? "All Subreddits (" + allReddit.length + ")" : s;
       return '<button type="button" class="pill-btn" data-sub-filter="' + esc(s) + '" aria-pressed="' + (s === state.activeSubreddit ? "true" : "false") + '">' + esc(label) + "</button>";
@@ -270,12 +229,12 @@
       return (
         '<article class="news-row ' + (r.image ? "" : "no-photo") + '">' +
         '  <div class="news-row-content">' +
-        '    <div class="story-meta"><a class="subreddit-tag" href="' + esc(safeUrl(subUrl)) + '" target="_blank" rel="noopener noreferrer">' + esc(r.subreddit) + "</a><span>&middot;</span><span>Reddit Community</span></div>" +
+        '    <div class="story-meta"><a class="subreddit-tag" href="' + esc(safeUrl(subUrl)) + '" target="_blank" rel="noopener noreferrer">' + esc(r.subreddit) + "</a><span>&middot;</span><span>Reddit</span></div>" +
         '    <h3 class="article-title"><a href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) + "</a></h3>" +
         '    <p class="article-summary">' + esc(r.summary || "") + "</p>" +
         '    <div class="paper-links">' +
         '      <a class="read-source-link" href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener noreferrer">Open Thread / Story &#8599;</a>' +
-        '      <a class="read-source-link muted-link" href="' + esc(safeUrl(subUrl)) + '" target="_blank" rel="noopener noreferrer">Visit ' + esc(r.subreddit) + " &#8599;</a>" +
+        '      <a class="read-source-link muted-link" href="' + esc(safeUrl(subUrl)) + '" target="_blank" rel="noopener noreferrer">Browse ' + esc(r.subreddit) + " &#8599;</a>" +
         "    </div>" +
         "  </div>" +
         photo +
@@ -287,13 +246,91 @@
       ? '<section id="reddit-section" class="reddit-section" aria-label="Reddit and Subreddits">' +
         '  <div class="section-bar">' +
         '    <h2>Reddit &amp; Subreddits</h2>' +
-        '    <span class="news-mono">' + visibleReddit.length + " discussions across " + (subs.length - 1) + " subreddits</span>" +
+        '    <span class="news-mono">' + visibleReddit.length + " posts across " + (subs.length - 1) + " subreddits</span>" +
         "  </div>" +
         '  <div class="section-filter-pills" role="group" aria-label="Filter by subreddit">' + subPillsHtml + "</div>" +
         redditRowsHtml +
         "</section>"
       : "";
 
+    // 2. Dedicated Hacker News Section
+    var hnSectionHtml = hnPosts.length
+      ? '<section id="hn-section" class="news-list-section" aria-label="Hacker News">' +
+        '  <div class="section-bar">' +
+        '    <h2>Hacker News</h2>' +
+        '    <span class="news-mono">' + hnPosts.length + " top tech stories</span>" +
+        "  </div>" +
+        hnPosts.map(function (h) {
+          var photo = h.image
+            ? '<a class="news-row-photo" href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener noreferrer">' +
+              '<img src="' + esc(safeUrl(h.image)) + '" alt="' + esc(h.title) + '" loading="lazy" onerror="this.closest(\'.news-row-photo\').remove();this.closest(\'.news-row\').classList.add(\'no-photo\');">' +
+              "</a>"
+            : "";
+          var stats = (h.points ? h.points + " pts" : "") + (h.comments ? " \u00B7 " + h.comments + " comments" : "");
+          return (
+            '<article class="news-row ' + (h.image ? "" : "no-photo") + '">' +
+            '  <div class="news-row-content">' +
+            '    <div class="story-meta"><span class="hn-tag">HN</span><span>&middot;</span><span>' + esc(h.source || "Hacker News") + "</span>" + (stats ? "<span>&middot;</span><span>" + esc(stats) + "</span>" : "") + "</div>" +
+            '    <h3 class="article-title"><a href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(h.title) + "</a></h3>" +
+            '    <p class="article-summary">' + esc(h.summary || "") + "</p>" +
+            '    <div class="paper-links">' +
+            '      <a class="read-source-link" href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener noreferrer">Read Article (' + esc(h.source || "Link") + ") &#8599;</a>" +
+                   (h.hn_url ? '<a class="read-source-link muted-link" href="' + esc(safeUrl(h.hn_url)) + '" target="_blank" rel="noopener noreferrer">HN Discussion &#8599;</a>' : "") +
+            "    </div>" +
+            "  </div>" +
+            photo +
+            "</article>"
+          );
+        }).join("") +
+        "</section>"
+      : "";
+
+    // 3. Tech & Product News Section (Lead + Articles)
+    var cats = ["All"];
+    allArticles.forEach(function (a) {
+      if (a.category && cats.indexOf(a.category) === -1) cats.push(a.category);
+    });
+    var visibleArticles = allArticles.filter(function (a) {
+      return state.activeCategory === "All" || a.category === state.activeCategory;
+    });
+
+    var leadImgHtml = lead.image
+      ? '<a class="lead-photo-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' +
+        '<img src="' + esc(safeUrl(lead.image)) + '" alt="' + esc(lead.title) + '" loading="lazy" onerror="this.closest(\'.lead-photo-link\').remove();document.querySelector(\'.lead-feature\').classList.add(\'no-photo\');">' +
+        "</a>"
+      : "";
+
+    var catPillsHtml = cats.length > 2
+      ? '<div class="section-filter-pills" role="group" aria-label="Filter tech articles">' +
+        cats.map(function (c) {
+          return '<button type="button" class="pill-btn" data-news-cat="' + esc(c) + '" aria-pressed="' + (c === state.activeCategory ? "true" : "false") + '">' + esc(c) + "</button>";
+        }).join("") +
+        "</div>"
+      : "";
+
+    var articlesHtml = visibleArticles.map(function (a) {
+      var href = a.url || (a.citations && a.citations[0] && a.citations[0].url) || "#";
+      var source = a.source || "Source";
+      var summary = (a.summary || a.eli5 || "").trim();
+      var photo = a.image
+        ? '<a class="news-row-photo" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' +
+          '<img src="' + esc(safeUrl(a.image)) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.closest(\'.news-row-photo\').remove();this.closest(\'.news-row\').classList.add(\'no-photo\');">' +
+          "</a>"
+        : "";
+      return (
+        '<article class="news-row ' + (a.image ? "" : "no-photo") + '">' +
+        '  <div class="news-row-content">' +
+        '    <div class="story-meta"><span class="story-meta-cat">' + esc(a.category || "Tech") + '</span><span>&middot;</span><span>' + esc(source) + "</span></div>" +
+        '    <h3 class="article-title"><a href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">' + esc(a.title) + "</a></h3>" +
+        '    <p class="article-summary">' + esc(summary) + "</p>" +
+        '    <a class="read-source-link" href="' + esc(safeUrl(href)) + '" target="_blank" rel="noopener noreferrer">Read full article (' + esc(source) + ") &#8599;</a>" +
+        "  </div>" +
+        photo +
+        "</article>"
+      );
+    }).join("");
+
+    // 4. Research Papers Section
     var papersHtml = papers.length
       ? '<section id="papers-section" class="papers-list-section" aria-label="Research Papers">' +
         '  <div class="section-bar"><h2>Research Papers</h2><span class="news-mono">' + papers.length + " papers · Plain English</span></div>" +
@@ -321,6 +358,8 @@
         "</section>"
       : "";
 
+    var totalCount = allReddit.length + hnPosts.length + (lead.title ? 1 : 0) + allArticles.length + papers.length;
+
     root.innerHTML =
       '<section class="paper-masthead">' +
       '  <div class="masthead-bar">' +
@@ -329,7 +368,7 @@
       '      <span class="masthead-sep">&middot;</span>' +
       '      <span>Edition #' + esc(ed.issue_num || 1) + "</span>" +
       '      <span class="masthead-sep">&middot;</span>' +
-      '      <span>' + (1 + allArticles.length + allReddit.length + papers.length) + " items</span>" +
+      '      <span>' + totalCount + " stories</span>" +
       "    </div>" +
       '    <button type="button" class="calendar-trigger" id="open-calendar-btn">' +
       '      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>' +
@@ -338,33 +377,41 @@
       "  </div>" +
       '  <div class="masthead-center">' +
       '    <h1 class="masthead-name">Daily News</h1>' +
-      '    <p class="masthead-deck">Technology, products, Reddit communities, and research papers — summarized simply every morning at 8:30 AM IST.</p>' +
+      '    <p class="masthead-deck">AI subreddits, Hacker News, technology &amp; product news, and research papers — updated every morning at 8:30 AM IST.</p>' +
       "  </div>" +
       '  <nav class="section-jump-bar" aria-label="Newspaper sections">' +
-      '    <a href="#top-story">Top Story</a>' +
-      '    <a href="#latest-stories">Latest News (' + allArticles.length + ")</a>" +
-           (allReddit.length ? '<a href="#reddit-section">Reddit &amp; Subreddits (' + allReddit.length + ")</a>" : "") +
-           (papers.length ? '<a href="#papers-section">Research Papers (' + papers.length + ")</a>" : "") +
+           (allReddit.length ? '<a href="#reddit-section">1. Reddit &amp; Subreddits (' + allReddit.length + ")</a>" : "") +
+           (hnPosts.length ? '<a href="#hn-section">2. Hacker News (' + hnPosts.length + ")</a>" : "") +
+      '    <a href="#latest-stories">3. Tech &amp; Product News (' + ((lead.title ? 1 : 0) + allArticles.length) + ")</a>" +
+           (papers.length ? '<a href="#papers-section">4. Research Papers (' + papers.length + ")</a>" : "") +
       "  </nav>" +
       "</section>" +
 
-      '<section id="top-story" class="lead-feature ' + (lead.image ? "" : "no-photo") + '" aria-label="Top story">' +
-      leadImgHtml +
-      '  <div>' +
-      '    <div class="story-meta"><span class="story-meta-cat">Top Story &middot; ' + esc(lead.category || "Tech") + '</span><span>&middot;</span><span>' + esc(lead.source || "Source") + "</span></div>" +
-      '    <h2 class="lead-title"><a href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(lead.title || ed.headline) + "</a></h2>" +
-      '    <p class="lead-summary">' + esc((lead.summary || lead.eli5 || "").trim()) + "</p>" +
-      '    <a class="read-source-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">Read full article (' + esc(lead.source || "source") + ") &#8599;</a>" +
-      "  </div>" +
-      "</section>" +
+      /* 1. SUBREDDITS FIRST */
+      redditSectionHtml +
 
-      '<section id="latest-stories" class="news-list-section" aria-label="Latest news">' +
-      '  <div class="section-bar"><h2>Latest Tech &amp; Product News</h2><span class="news-mono">' + visibleArticles.length + " articles</span></div>" +
+      /* 2. HACKER NEWS SECOND */
+      hnSectionHtml +
+
+      /* 3. TECH & PRODUCT NEWS THIRD */
+      '<section id="latest-stories" class="news-list-section" aria-label="Tech and Product News">' +
+      '  <div class="section-bar"><h2>Tech &amp; Product News</h2><span class="news-mono">' + ((lead.title ? 1 : 0) + visibleArticles.length) + " articles</span></div>" +
+         (lead.title
+           ? '<div class="lead-feature ' + (lead.image ? "" : "no-photo") + '">' +
+             leadImgHtml +
+             '  <div>' +
+             '    <div class="story-meta"><span class="story-meta-cat">Featured &middot; ' + esc(lead.category || "Tech") + '</span><span>&middot;</span><span>' + esc(lead.source || "Source") + "</span></div>" +
+             '    <h3 class="lead-title"><a href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(lead.title) + "</a></h3>" +
+             '    <p class="lead-summary">' + esc((lead.summary || lead.eli5 || "").trim()) + "</p>" +
+             '    <a class="read-source-link" href="' + esc(safeUrl(lead.url)) + '" target="_blank" rel="noopener noreferrer">Read full article (' + esc(lead.source || "source") + ") &#8599;</a>" +
+             "  </div>" +
+             "</div>"
+           : "") +
       catPillsHtml +
       articlesHtml +
       "</section>" +
 
-      redditSectionHtml +
+      /* 4. RESEARCH PAPERS FOURTH */
       papersHtml;
 
     var calBtn = document.getElementById("open-calendar-btn");
@@ -380,18 +427,18 @@
       });
     }
 
-    root.querySelectorAll("[data-news-cat]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        state.activeCategory = btn.getAttribute("data-news-cat") || "All";
-        renderEdition();
-      });
-    });
-
     root.querySelectorAll("[data-sub-filter]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         state.activeSubreddit = btn.getAttribute("data-sub-filter") || "All";
         renderEdition();
-        var sec = document.getElementById("reddit-section");
+      });
+    });
+
+    root.querySelectorAll("[data-news-cat]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.activeCategory = btn.getAttribute("data-news-cat") || "All";
+        renderEdition();
+        var sec = document.getElementById("latest-stories");
         if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });

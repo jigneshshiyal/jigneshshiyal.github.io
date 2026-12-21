@@ -394,6 +394,23 @@
   text-decoration: underline;
 }
 
+.hn-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #b45309;
+  background: rgba(217, 119, 6, 0.12);
+  border: 1px solid rgba(217, 119, 6, 0.28);
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+}
+
+[data-theme="dark"] .hn-tag {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.14);
+  border-color: rgba(251, 191, 36, 0.3);
+}
+
 .muted-link {
   color: var(--text-muted);
   font-weight: 500;
