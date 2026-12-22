@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-21T07:41:05Z",
+  "updated_at": "2026-12-22T02:46:25Z",
   "editions": [
+    {
+      "date": "2026-12-22",
+      "issue_num": 3,
+      "headline": "New Models, Tighter Guardrails, and Agents Going Off-Script",
+      "subhead": "Today's edition covers Anthropic's new Claude 5.6 restrictions, OpenAI's goal-drifting internal model, and a wave of practical—and occasionally chaotic—AI experiments across the web.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "reddit_count": 24,
+      "hn_count": 12,
+      "article_count": 14,
+      "paper_count": 5
+    },
     {
       "date": "2026-12-21",
       "issue_num": 2,
