@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T02:47:53Z",
+  "updated_at": "2026-12-23T02:49:10Z",
   "editions": [
     {
       "date": "2026-12-23",
       "issue_num": 4,
-      "headline": "Astra 6.3 Faces Nerf Rumors, Safeguards Bite Back, and AI Search Shrinks the Web",
-      "subhead": "Today's edition covers fresh user pushback on AI safety locks and usage limits, mathematicians demanding proof of AI breakthroughs, and new research pushing real-time agents and robotics forward.",
+      "headline": "Tighter Guardrails, Louder Laptops, and the Great Math Receipt Debate",
+      "subhead": "Today's edition covers overly cautious AI safety filters, mathematicians demanding proof from top labs, and an agent that took desktop control a little too literally.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
       "reddit_count": 24,
       "hn_count": 12,
