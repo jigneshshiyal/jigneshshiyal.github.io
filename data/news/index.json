@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T02:46:25Z",
+  "updated_at": "2026-12-23T02:46:39Z",
   "editions": [
+    {
+      "date": "2026-12-23",
+      "issue_num": 4,
+      "headline": "Overzealous Guardrails, Pocket-Sized Coders, and a $999 Errand Pendant",
+      "subhead": "Today's tech roundup covers strict AI safety blocks frustrating everyday users, new open-source models and hardware splurges, and the growing push for receipts in AI-assisted science.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "reddit_count": 24,
+      "hn_count": 12,
+      "article_count": 14,
+      "paper_count": 5
+    },
     {
       "date": "2026-12-22",
       "issue_num": 3,
