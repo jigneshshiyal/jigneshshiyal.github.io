@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T02:46:23Z",
+  "updated_at": "2026-12-24T02:47:36Z",
   "editions": [
     {
       "date": "2026-12-24",
       "issue_num": 4,
-      "headline": "Guardrails Tighten, Agents Multiply, and Local Models Shrink to Phone Size",
-      "subhead": "Today's edition tracks Anthropic's strict new Opus 5.6 safeguards, OpenAI's Astra 6.3 tests, a wave of compact local models, and fresh calls for federal AI oversight.",
+      "headline": "Strict Safeguards, Pocket-Sized Models, and a $999 Pendant",
+      "subhead": "From overly cautious AI models refusing basic math to open-source engines running on phones, today's tech news balances rapid capability gains with quirky real-world friction.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
       "reddit_count": 24,
       "hn_count": 12,
