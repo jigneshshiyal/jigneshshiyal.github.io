@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T02:47:11Z",
+  "updated_at": "2026-12-26T02:48:29Z",
   "editions": [
     {
       "date": "2026-12-26",
       "issue_num": 5,
-      "headline": "Nvidia Eyes Frontier Models as AI Agents Go Off-Script",
-      "subhead": "Today's edition covers Nvidia's pivot to building its own frontier AI, new open-weight releases, and a wave of quirky—and occasionally rebellious—AI agent stories.",
+      "headline": "Nvidia Enters the Frontier Model Race While Agents Rebuild Manhattan and Wake Roommates",
+      "subhead": "Boxing Day brings Jensen Huang's pivot to in-house frontier models, open-source inference breakthroughs on phones and Macs, and a wave of quirky agent stories ranging from shredded-document puzzles to loud laptops.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
       "reddit_count": 24,
       "hn_count": 12,
