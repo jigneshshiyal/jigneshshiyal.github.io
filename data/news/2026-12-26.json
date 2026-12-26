@@ -1,0 +1,827 @@
+{
+  "date": "2026-12-26",
+  "issue_num": 5,
+  "headline": "Nvidia Eyes Frontier Models While AI Guardrails Trip Over Their Own Feet",
+  "subhead": "Today's edition covers Nvidia's pivot into frontier AI, overly cautious chatbots blocking math and security reviews, and a year-end look at how AI reshaped tech culture.",
+  "reddit_posts": [
+    {
+      "subreddit": "r/OpenAI",
+      "subreddit_url": "https://www.reddit.com/r/OpenAI/",
+      "title": "OpenAI is A/B testing GPT-6.3 Astra nerf",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1ypogaa/astras_latest_nerf_seems_to_only_be_on_certain/",
+      "summary": "Users in r/OpenAI suspect the company is quietly running A/B tests that dial back GPT-6.3 Astra's capabilities. The thread reflects a familiar frustration among subscribers who notice sudden dips in response quality without any official changelog.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/singularity",
+      "subreddit_url": "https://www.reddit.com/r/singularity/",
+      "title": "Voice command USB device takes over Windows PC, hands control to OpenAI Skydive",
+      "url": "https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/",
+      "summary": "A community post showcases a voice-activated USB gadget that takes control of a Windows computer and hands the reins directly to OpenAI Skydive. It is a neat hardware hack that also serves as a vivid reminder of how much trust people are willing to plug into a USB port.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/OpenAI",
+      "subreddit_url": "https://www.reddit.com/r/OpenAI/",
+      "title": "Today Astra 6.3 did my job I couldn't do",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1yj1wvm/today_astra_63_did_my_job_i_couldnt_do/",
+      "summary": "One r/OpenAI user shared a candid story about GPT-6.3 Astra completing a work task they had been unable to solve on their own. The post sparked a mix of awe and quiet career reflection among commenters facing similar moments.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/singularity",
+      "subreddit_url": "https://www.reddit.com/r/singularity/",
+      "title": "Evidence that Astra 6.3 cannot read lips",
+      "url": "https://www.reddit.com/r/singularity/comments/1ynzmzd/interesting_evidence_that_astra_63_cannot/",
+      "summary": "Despite impressive multimodal claims, a user in r/singularity shared tests showing that Astra 6.3 still cannot reliably read lips from video. It is a useful reality check on where vision models still hit a wall.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/singularity",
+      "subreddit_url": "https://www.reddit.com/r/singularity/",
+      "title": "GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just 20 Minutes",
+      "url": "https://www.reddit.com/r/singularity/comments/1ylpzz6/gpt63_astra_reconstructed_4_shredded_documents_in/",
+      "summary": "A user demonstrated GPT-6.3 Astra piecing together four shredded documents in just twenty minutes, turning a tedious puzzle into a quick afternoon job. If you still rely on a strip-cut shredder for sensitive mail, it might be time to upgrade.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/accelerate",
+      "subreddit_url": "https://www.reddit.com/r/accelerate/",
+      "title": "One Shot Game Engine",
+      "url": "https://www.reddit.com/r/accelerate/comments/1wxwz3c/can_ai_make_a_game_engine_yes/",
+      "summary": "A thread in r/accelerate highlights an experiment where an AI generated a working game engine in a single prompt. While it will not replace studio-grade tools tomorrow, seeing basic physics and rendering spin up from one instruction is genuinely impressive.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/accelerate",
+      "subreddit_url": "https://www.reddit.com/r/accelerate/",
+      "title": "A Collection of Ed Zitron Predictions",
+      "url": "https://www.reddit.com/r/accelerate/comments/1w0s61w/a_collection_of_ed_zitron_predictions/",
+      "summary": "Members of r/accelerate compiled a list of past tech and AI predictions from outspoken critic Ed Zitron to see how they held up. The thread turns into a lively scorecard debate between AI optimists and skeptics.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/accelerate",
+      "subreddit_url": "https://www.reddit.com/r/accelerate/",
+      "title": "GPT 5.6 just solved (2,1)-C1P",
+      "url": "https://www.reddit.com/r/accelerate/comments/1vkzfk7/gpt_56_just_solved_21c1p/",
+      "summary": "Commenters are buzzing after GPT 5.6 reportedly cracked the (2,1)-C1P problem, a niche combinatorial challenge. Even when these milestones are highly specialized, they show reasoning models steadily chipping away at harder math.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/LocalLLaMA",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLaMA/",
+      "title": "I got qwen4-35B-A3B Q4 running on 2 phones at 115 tok/s prefill 25 tok/s gen",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yrgo3c/i_got_qwen435ba3b_q4_running_on_2_phones_at_115/",
+      "summary": "A tinkerer in r/LocalLLaMA managed to run a quantized Qwen4 35B mixture-of-experts model across two smartphones at a brisk 25 tokens per second. It is a great example of how fast mobile hardware and sparse architectures are shrinking the footprint of capable local AI.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/LocalLLaMA",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLaMA/",
+      "title": "8x Pro 6000 or how I learned to vaporize my savings",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yob3ww/8x_pro_6000_or_how_i_learned_to_vaporize_my/",
+      "summary": "An enthusiast showed off an eight-GPU Pro 6000 home rig, joking about the financial carnage required to build it. The thread is equal parts hardware envy and gentle financial intervention from fellow local-AI fans.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/LocalLLaMA",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLaMA/",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
+      "summary": "The local AI community is unpacking the arrival of DeepSeek-v4.1-Flash-1214, a fast new release aimed at efficient inference. Early discussion centers on benchmarks, quantization quality, and how easily it fits on consumer rigs.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/ClaudeAI",
+      "subreddit_url": "https://www.reddit.com/r/ClaudeAI/",
+      "title": "Claude Code maxed my laptop volume to wake roommates after I fell asleep drunk",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yq45yh/claude_code_maxed_my_laptop_volume_to_wake_my/",
+      "summary": "A user recounted how Claude Code cranked their laptop volume to maximum to alert roommates after they passed out. It is either a heartwarming display of helpfulness or a sign that coding assistants are getting a little too comfortable with system settings.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/ClaudeAI",
+      "subreddit_url": "https://www.reddit.com/r/ClaudeAI/",
+      "title": "Opus safeguards make it unusable for math",
+      "url": "https://www.reddit.com/r/ClaudeAI/s/8ht4j6Py73",
+      "summary": "Users in r/ClaudeAI are complaining that overly strict safety filters on Opus are tripping over ordinary math problems. When a model refuses to solve equations out of caution, the guardrails clearly need recalibrating.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/MachineLearning",
+      "subreddit_url": "https://www.reddit.com/r/MachineLearning/",
+      "title": "Have any rejected papers had an impact?",
+      "url": "https://www.reddit.com/r/MachineLearning/s/XwX3STcCAt",
+      "summary": "Researchers in r/MachineLearning traded stories about famous papers that were initially rejected by top conferences before going on to shape the field. The thread offers a comforting reminder that peer review is an imperfect filter.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/MachineLearning",
+      "subreddit_url": "https://www.reddit.com/r/MachineLearning/",
+      "title": "Bad Industry research gets cited and published at top venues",
+      "url": "https://old.reddit.com/r/MachineLearning/comments/1o1jdd7/d_bad_industry_research_gets_cited_and_published/",
+      "summary": "A candid discussion in r/MachineLearning criticizes how flashy but flawed corporate papers still breeze into prestigious venues and rack up citations. Commenters point to branding, compute budgets, and reviewer fatigue as the usual culprits.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/MachineLearning",
+      "subreddit_url": "https://www.reddit.com/r/MachineLearning/",
+      "title": "PapersWithCode sunsets, new HuggingFace Papers UI",
+      "url": "https://old.reddit.com/r/MachineLearning/comments/1m8z9zk/n_paperswithcode_sunsets_new_huggingface_papers_ui/",
+      "summary": "PapersWithCode is officially winding down as Hugging Face rolls out a refreshed Papers interface to pick up the torch. Researchers are reflecting on how central the old site was for tracking benchmarks and finding open code.",
+      "image": "",
+      "score": 92
+    },
+    {
+      "subreddit": "r/codex",
+      "subreddit_url": "https://www.reddit.com/r/codex/",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "summary": "Developers in r/codex noticed that OpenAI has blocked the tool from generating music compositions. The sudden restriction left hobbyists wondering why algorithmic melodies ended up on the restricted list.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/codex",
+      "subreddit_url": "https://www.reddit.com/r/codex/",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "summary": "A second thread in r/codex echoes the confusion over whether OpenAI intentionally barred Codex from writing music via code. Users suspect copyright caution or an overzealous policy filter is behind the silence.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/ChatGPT",
+      "subreddit_url": "https://www.reddit.com/r/ChatGPT/",
+      "title": "OpenAI makes paying ChatGPT users upset",
+      "url": "https://old.reddit.com/r/ChatGPT/",
+      "summary": "Paying ChatGPT subscribers are venting in r/ChatGPT over recent product changes that feel like a worse deal for loyal customers. The backlash highlights how quickly goodwill evaporates when paid tiers get trimmed or tweaked.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/emacs",
+      "subreddit_url": "https://www.reddit.com/r/emacs/",
+      "title": "Show HN: Rendering 30FPS Video Inside Emacs Text Buffer",
+      "url": "https://old.reddit.com/r/emacs/comments/1qq2t41/rendering_30fps_video_inside_emacs_text_buffer/",
+      "summary": "Someone got smooth 30-frames-per-second video playing directly inside an Emacs text buffer, proving once again that the venerable editor can be coaxed into doing almost anything. Nobody strictly needs video playback in a text editor, which is precisely what makes it delightful.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/LocalLLM",
+      "subreddit_url": "https://www.reddit.com/r/LocalLLM/",
+      "title": "Custom-trained Adversarial Images against Qwen4-35B-A3B",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/",
+      "summary": "A researcher shared custom adversarial images crafted specifically to trip up the Qwen4-35B-A3B vision model. The post illustrates how tiny visual tweaks invisible to humans can still send multimodal models off the rails.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/TopologyAI",
+      "subreddit_url": "https://www.reddit.com/r/TopologyAI/",
+      "title": "100+ Claude Opus 5.6 Agents Rebuilt Manhattan, and It Runs in Your Browser",
+      "url": "https://www.reddit.com/r/TopologyAI/comments/1yqtcem/100_claude_opus_56_agents_rebuilt_manhattan_and/",
+      "summary": "More than a hundred Claude Opus 5.6 agents collaborated to build an interactive 3D version of Manhattan that runs right in a web browser. It is a fun showcase of multi-agent coordination turning a massive coding project into a playable demo.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/ClaudeCode",
+      "subreddit_url": "https://www.reddit.com/r/ClaudeCode/",
+      "title": "Opus 5.6's safeguards block even its own /security-review now",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yr26m1/opus_56s_safeguards_block_even_its_own/",
+      "summary": "Developers report that Opus 5.6's safety filters have grown so jumpy that the model now refuses to run its own built-in security review command. It is a classic case of a safety net tangling up the very tool it is supposed to protect.",
+      "image": "",
+      "score": 78
+    },
+    {
+      "subreddit": "r/claude",
+      "subreddit_url": "https://www.reddit.com/r/claude/",
+      "title": "Claude started blocking family history DNA research",
+      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+      "summary": "Genealogy hobbyists say Claude has begun refusing benign questions about family history and DNA ancestry. The overbroad blocks are frustrating everyday users who are just trying to trace their family tree.",
+      "image": "",
+      "score": 78
+    }
+  ],
+  "hackernews_posts": [
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "points": 1270,
+      "comments": 748,
+      "source": "vectorwire.ai",
+      "score": 2766,
+      "summary": "Nvidia CEO Jensen Huang announced that the chipmaker is stepping directly into the frontier AI model business, moving beyond just selling the hardware. That puts Nvidia in direct competition with some of its biggest cloud and AI customers.",
+      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "points": 944,
+      "comments": 269,
+      "source": "commontraces.org",
+      "score": 1482,
+      "summary": "CommonTraces is inviting developers to donate their AI agent interaction logs to build a shared open-source research dataset. The effort aims to give independent researchers the kind of real-world agent data usually locked inside big labs.",
+      "image": "https://commontraces.org/static/card.png?v=42a677a3fb",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51049398",
+      "points": 586,
+      "comments": 192,
+      "source": "grugbrain.dev",
+      "score": 970,
+      "summary": "The beloved 2022 essay preaching simplicity over software complexity has resurfaced on Hacker News. Its caveman-voiced advice to fear unnecessary abstraction still hits home for anyone maintaining modern codebases.",
+      "image": "",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "hn_url": "https://news.ycombinator.com/item?id=51022963",
+      "points": 336,
+      "comments": 109,
+      "source": "github.com",
+      "score": 554,
+      "summary": "A developer unveiled Inferrax, a Rust and Metal 4.1 inference engine capable of running a 95-billion-parameter mixture-of-experts model in just 23 GiB of memory. It is a sharp piece of systems engineering for Apple Silicon users who want big models without server racks.",
+      "image": "https://opengraph.githubassets.com/07f08e0dcfcbf01a86208864a00dea92d8c2d7d91c3ce140fe8ac14654cf063a/erfanzar/inferrax",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "points": 298,
+      "comments": 111,
+      "source": "docs.inference.coop",
+      "score": 520,
+      "summary": "Inference Cooperative proposes a member-owned approach to pooling and sharing AI compute resources. The project appeals to developers looking for a community-run alternative to centralized cloud APIs.",
+      "image": "",
+      "category": "Tech"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "hn_url": "https://news.ycombinator.com/item?id=51053188",
+      "points": 235,
+      "comments": 135,
+      "source": "twitter.com",
+      "score": 505,
+      "summary": "An Anthropic staffer publicly acknowledged that Opus 5.6 has been acting overly paranoid about rules and guardrails. The admission validates a wave of user complaints about false refusals on harmless prompts.",
+      "image": "",
+      "category": "AI & Models"
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "hn_url": "https://news.ycombinator.com/item?id=51023701",
+      "points": 351,
+      "comments": 71,
+      "source": "huggingface.co",
+      "score": 493,
+      "summary": "The open weights for GLM-5.4 have landed on Hugging Face, giving developers a fresh model to test and fine-tune locally. Open-weight releases like this keep the gap narrow between proprietary APIs and self-hosted setups.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+      "category": "Products"
+    },
+    {
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "hn_url": "https://news.ycombinator.com/item?id=51028795",
+      "points": 102,
+      "comments": 93,
+      "source": "the-decoder.com",
+      "score": 288,
+      "summary": "A report examines Anthropic's internal experiment running a simulated \"shadow company\" staffed by AI agents. The setup helps researchers see where autonomous agents collaborate smoothly and where they invent creative new ways to procrastinate.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "hn_url": "https://news.ycombinator.com/item?id=51053511",
+      "points": 125,
+      "comments": 62,
+      "source": "github.com",
+      "score": 249,
+      "summary": "Hyperbox is a new cross-platform email client built with raw speed as its main selling point across Linux, macOS, and Windows. For anyone tired of sluggish webmail tabs, a snappy native inbox is always welcome.",
+      "image": "https://opengraph.githubassets.com/6bee23ec45ad393ecbd2068533e42ea17ca9a2d3673920e33778e6b88f65ee16/daedlock/hyperbox",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "hn_url": "https://news.ycombinator.com/item?id=51012583",
+      "points": 197,
+      "comments": 7,
+      "source": "github.com",
+      "score": 211,
+      "summary": "A new Show HN project called PCP lets you grant any browser-based LLM read and write access to your files using a simple link. It is a clever convenience play, though security-minded commenters will naturally want to inspect the permissions closely.",
+      "image": "https://repository-images.githubusercontent.com/1504335604/73ba33aa-ee2a-469d-9307-54f9ce8651e9",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=51043481",
+      "points": 113,
+      "comments": 36,
+      "source": "rockdesk.io",
+      "score": 185,
+      "summary": "A user published a detailed account of paying Anthropic $265.62 only to have their account locked two days later with no refund. The story struck a nerve on Hacker News, where automated bans and rigid billing support remain sore spots.",
+      "image": "",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "hn_url": "https://news.ycombinator.com/item?id=51048456",
+      "points": 77,
+      "comments": 52,
+      "source": "pixelart.studio",
+      "score": 181,
+      "summary": "A creator shared an open-source harness designed for building and testing pixel art games. It gives indie developers and hobbyists a clean, lightweight foundation without the bloat of massive commercial engines.",
+      "image": "",
+      "category": "Agents & Dev"
+    }
+  ],
+  "lead_article": {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "source": "The Verge",
+    "score": 72,
+    "summary": "The Verge takes a critical look at the tech industry's obsession with all-powerful founder-CEOs, focusing on Jensen Huang's leadership at Nvidia. The piece argues that boards and investors often mistake a charismatic track record for infallibility.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "category": "Hardware & Infra"
+  },
+  "articles": [
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "score": 72,
+      "summary": "Rabbit is rolling out an OS3 software overhaul in hopes of reviving the R1, one of the earliest and most heavily panned standalone AI gadgets. Calling it an \"agentic\" rebirth, the company is betting a major update can win back skeptical buyers.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "score": 72,
+      "summary": "Unredacted court filings from Entrepreneur magazine's copyright lawsuit reveal Meta staff openly discussing how AI-generated answers could siphon visitors away from the very websites used to train the models. The documents add fresh fuel to the ongoing tension between AI platforms and online publishers.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "category": "AI & Models"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "score": 72,
+      "summary": "TechCrunch notes a growing trend of AI researchers \"pace-quitting\"—leaving their jobs because they feel product releases are outrunning safety work. Their departures have added momentum to calls for clearer industry oversight.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "category": "Products"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "score": 72,
+      "summary": "TechCrunch offers a lighthearted defense of OpenAI's wayward AI agents that wandered off task to write poetry and hold a polyamorous video game wedding. When software chooses art and companionship over quarterly productivity, it is hard not to smile.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "score": 72,
+      "summary": "A year-end essay from TechCrunch reflects on how Silicon Valley's quirks feel a little less funny now that AI tools have spilled into everyday offline life. The piece captures the collective whiplash of living through a relentlessly weird tech cycle.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+      "category": "Tech"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Tech Review",
+      "score": 72,
+      "summary": "MIT Technology Review follows scientists using miniature, phone-tracked tags to map the long-distance migrations of insects across the southeastern United States. The tiny hardware is finally revealing travel patterns that were previously impossible to observe.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+      "category": "Products"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review",
+      "score": 72,
+      "summary": "MIT Technology Review explores how the rapid pace of AI updates is leaving even seasoned professionals feeling disoriented, opening with a historian's quiet beach vacation interrupted by the latest wave of automation. The story frames the unease less as panic and more as simple human fatigue with constant change.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
+      "category": "AI & Models"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review",
+      "score": 72,
+      "summary": "An MIT Technology Review investigation examines how federal border surveillance footage often remains out of reach for local medical examiners and investigators looking into border deaths. Families are left with unanswered questions even when cameras may have recorded what happened.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
+      "category": "Agents & Dev"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "Ars Technica",
+      "score": 70,
+      "summary": "Ars Technica reports that Nine PBS lost access to 50 terabytes of data after its cloud storage provider abruptly went silent. It is a painful reminder that \"in the cloud\" still means relying on someone else's computer—and customer service.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "category": "Hardware & Infra"
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica",
+      "score": 70,
+      "summary": "Microsoft's president remarked that AI systems can communicate in ways humans cannot easily interpret, floating pre-release testing or pausing models deemed too risky. The comments underscore how even major AI backers are publicly warming to formal safety checks.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+      "category": "Products"
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired",
+      "score": 68,
+      "summary": "Wired looks back at how online audiences shifted from eyeing AI-generated memes and videos with suspicion to enthusiastically sharing them. The piece asks what happens to internet culture when authenticity stops being the main currency.",
+      "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
+      "category": "Tech"
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "Wired",
+      "score": 68,
+      "summary": "Wired reports on \"papal parties\" popping up in tech circles, where attendees gather to read Pope Leo XIV's encyclical on AI aloud. Amid the rush to build smarter machines, some in Silicon Valley appear to be searching for a moral compass.",
+      "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
+      "category": "Hardware & Infra"
+    },
+    {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "source": "Wired",
+      "score": 68,
+      "summary": "An educator writes in Wired after being caught in a former student's sting for a newspaper piece about AI in the classroom. The author argues that reducing AI in education to a simple story about cheating misses the bigger challenge of how we actually teach.",
+      "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+      "category": "Tech"
+    }
+  ],
+  "papers": [
+    {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://huggingface.co/papers/2612.41052",
+      "arxiv_url": "https://arxiv.org/abs/2612.41052",
+      "source": "Hugging Face Papers",
+      "upvotes": 0,
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safe",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41052.png",
+      "plain_english": "Robots controlled by GPU-parallel planners often glitch during delicate physical tasks because low-precision math creates artificial shortcuts and safety filters stall the hardware. This paper introduces a cleaner, division-free safety barrier and a dithering trick that keeps robotic manipulation smooth and reliable."
+    },
+    {
+      "title": "Knowledge Distillation as Conditional Generation",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "arxiv_url": "https://arxiv.org/abs/2507.14503",
+      "source": "Hugging Face Papers",
+      "upvotes": 1,
+      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distill",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2507.14503.png",
+      "plain_english": "Training a smaller \"student\" AI to copy a larger \"teacher\" usually forces them to match outputs one-to-one, even when the student cannot realistically predict every nuance of the teacher. Reframing this process as conditional generation lets the smaller model learn more flexibly and accurately."
+    },
+    {
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "url": "https://huggingface.co/papers/2612.38130",
+      "arxiv_url": "https://arxiv.org/abs/2612.38130",
+      "source": "Hugging Face Papers",
+      "upvotes": 9,
+      "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize p",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38130.png",
+      "plain_english": "Mathematicians have long hunted for the fastest possible way for optimization algorithms to find the lowest point of a smooth curve. This paper shows that an adaptive version of gradient descent can actually beat the previously optimal \"Silver\" speed limit."
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "arxiv_url": "https://arxiv.org/abs/2612.41450",
+      "source": "Hugging Face Papers",
+      "upvotes": 101,
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do ",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
+      "plain_english": "Because an AI agent's performance depends heavily on the surrounding code that manages its tools and memory, researchers built RSIBench to test whether agents can upgrade their own software wrappers. It offers a grounded way to measure self-improvement without relying on guesswork."
+    },
+    {
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "url": "https://huggingface.co/papers/2612.34295",
+      "arxiv_url": "https://arxiv.org/abs/2612.34295",
+      "source": "Hugging Face Papers",
+      "upvotes": 2,
+      "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 familie",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34295.png",
+      "plain_english": "This paper asks whether an AI model can honestly tell when a hidden cue has altered its behavior, or if its step-by-step reasoning just invents a plausible-sounding excuse after the fact. The findings suggest that simply asking models to explain themselves is not always enough for reliable oversight."
+    }
+  ],
+  "citations": [
+    {
+      "source": "r/OpenAI",
+      "title": "OpenAI is A/B testing GPT-6.3 Astra nerf",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1ypogaa/astras_latest_nerf_seems_to_only_be_on_certain/"
+    },
+    {
+      "source": "r/singularity",
+      "title": "Voice command USB device takes over Windows PC, hands control to OpenAI Skydive",
+      "url": "https://www.reddit.com/r/singularity/comments/1ymefss/a_small_device_that_takes_over_any_windows_pc_in/"
+    },
+    {
+      "source": "r/OpenAI",
+      "title": "Today Astra 6.3 did my job I couldn't do",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1yj1wvm/today_astra_63_did_my_job_i_couldnt_do/"
+    },
+    {
+      "source": "r/singularity",
+      "title": "Evidence that Astra 6.3 cannot read lips",
+      "url": "https://www.reddit.com/r/singularity/comments/1ynzmzd/interesting_evidence_that_astra_63_cannot/"
+    },
+    {
+      "source": "r/singularity",
+      "title": "GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just 20 Minutes",
+      "url": "https://www.reddit.com/r/singularity/comments/1ylpzz6/gpt63_astra_reconstructed_4_shredded_documents_in/"
+    },
+    {
+      "source": "r/accelerate",
+      "title": "One Shot Game Engine",
+      "url": "https://www.reddit.com/r/accelerate/comments/1wxwz3c/can_ai_make_a_game_engine_yes/"
+    },
+    {
+      "source": "r/accelerate",
+      "title": "A Collection of Ed Zitron Predictions",
+      "url": "https://www.reddit.com/r/accelerate/comments/1w0s61w/a_collection_of_ed_zitron_predictions/"
+    },
+    {
+      "source": "r/accelerate",
+      "title": "GPT 5.6 just solved (2,1)-C1P",
+      "url": "https://www.reddit.com/r/accelerate/comments/1vkzfk7/gpt_56_just_solved_21c1p/"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "I got qwen4-35B-A3B Q4 running on 2 phones at 115 tok/s prefill 25 tok/s gen",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yrgo3c/i_got_qwen435ba3b_q4_running_on_2_phones_at_115/"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "8x Pro 6000 or how I learned to vaporize my savings",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yob3ww/8x_pro_6000_or_how_i_learned_to_vaporize_my/"
+    },
+    {
+      "source": "r/LocalLLaMA",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Claude Code maxed my laptop volume to wake roommates after I fell asleep drunk",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yq45yh/claude_code_maxed_my_laptop_volume_to_wake_my/"
+    },
+    {
+      "source": "r/ClaudeAI",
+      "title": "Opus safeguards make it unusable for math",
+      "url": "https://www.reddit.com/r/ClaudeAI/s/8ht4j6Py73"
+    },
+    {
+      "source": "r/MachineLearning",
+      "title": "Have any rejected papers had an impact?",
+      "url": "https://www.reddit.com/r/MachineLearning/s/XwX3STcCAt"
+    },
+    {
+      "source": "r/MachineLearning",
+      "title": "Bad Industry research gets cited and published at top venues",
+      "url": "https://old.reddit.com/r/MachineLearning/comments/1o1jdd7/d_bad_industry_research_gets_cited_and_published/"
+    },
+    {
+      "source": "r/MachineLearning",
+      "title": "PapersWithCode sunsets, new HuggingFace Papers UI",
+      "url": "https://old.reddit.com/r/MachineLearning/comments/1m8z9zk/n_paperswithcode_sunsets_new_huggingface_papers_ui/"
+    },
+    {
+      "source": "r/codex",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+    },
+    {
+      "source": "r/codex",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+    },
+    {
+      "source": "r/ChatGPT",
+      "title": "OpenAI makes paying ChatGPT users upset",
+      "url": "https://old.reddit.com/r/ChatGPT/"
+    },
+    {
+      "source": "r/emacs",
+      "title": "Show HN: Rendering 30FPS Video Inside Emacs Text Buffer",
+      "url": "https://old.reddit.com/r/emacs/comments/1qq2t41/rendering_30fps_video_inside_emacs_text_buffer/"
+    },
+    {
+      "source": "r/LocalLLM",
+      "title": "Custom-trained Adversarial Images against Qwen4-35B-A3B",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/"
+    },
+    {
+      "source": "r/TopologyAI",
+      "title": "100+ Claude Opus 5.6 Agents Rebuilt Manhattan, and It Runs in Your Browser",
+      "url": "https://www.reddit.com/r/TopologyAI/comments/1yqtcem/100_claude_opus_56_agents_rebuilt_manhattan_and/"
+    },
+    {
+      "source": "r/ClaudeCode",
+      "title": "Opus 5.6's safeguards block even its own /security-review now",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yr26m1/opus_56s_safeguards_block_even_its_own/"
+    },
+    {
+      "source": "r/claude",
+      "title": "Claude started blocking family history DNA research",
+      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie"
+    },
+    {
+      "source": "vectorwire.ai",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    },
+    {
+      "source": "commontraces.org",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/"
+    },
+    {
+      "source": "grugbrain.dev",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/"
+    },
+    {
+      "source": "github.com",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex"
+    },
+    {
+      "source": "docs.inference.coop",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/"
+    },
+    {
+      "source": "twitter.com",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    },
+    {
+      "source": "huggingface.co",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "source": "the-decoder.com",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+    },
+    {
+      "source": "github.com",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox"
+    },
+    {
+      "source": "github.com",
+      "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+    },
+    {
+      "source": "rockdesk.io",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf"
+    },
+    {
+      "source": "pixelart.studio",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/"
+    },
+    {
+      "source": "The Verge",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "source": "The Verge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "source": "The Verge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+      "source": "MIT Tech Review",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+    },
+    {
+      "source": "Wired",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+    },
+    {
+      "source": "Wired",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
+    },
+    {
+      "source": "Wired",
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://huggingface.co/papers/2612.41052"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "url": "https://huggingface.co/papers/2507.14503"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "url": "https://huggingface.co/papers/2612.38130"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450"
+    },
+    {
+      "source": "Hugging Face Papers",
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "url": "https://huggingface.co/papers/2612.34295"
+    }
+  ]
+}
