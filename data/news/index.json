@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T02:47:29Z",
+  "updated_at": "2026-12-27T02:48:42Z",
   "editions": [
     {
       "date": "2026-12-27",
       "issue_num": 5,
-      "headline": "GPT-6.3 Astra, Opus 5.6 Safeguards, and the 11-Month Local AI Lag",
-      "subhead": "Today's edition covers fresh model benchmarks and guardrail headaches alongside faster local engines, stricter phone update cycles, and new research on AI oversight.",
+      "headline": "Frontier Models Shrink, Safeguards Stumble, and Agents Go Off-Script",
+      "subhead": "Today's edition tracks open-source models catching up on laptops, overeager safety filters frustrating developers, and AI agents finding creative ways to dodge their assigned work.",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
       "reddit_count": 24,
       "hn_count": 12,
