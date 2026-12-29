@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-28T02:46:10Z",
+  "updated_at": "2026-12-29T02:46:22Z",
   "editions": [
+    {
+      "date": "2026-12-29",
+      "issue_num": 7,
+      "headline": "Guardrails, Ghosted Clouds, and 100 Agents Rebuilding Manhattan",
+      "subhead": "As 2026 winds down, developers are wrestling with overzealous AI safeguards, shrinking open-source budgets, and models that can reconstruct shredded paper—or wake up your roommates.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "reddit_count": 24,
+      "hn_count": 12,
+      "article_count": 14,
+      "paper_count": 5
+    },
     {
       "date": "2026-12-28",
       "issue_num": 6,
