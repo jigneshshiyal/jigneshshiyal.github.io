@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T02:46:00Z",
+  "updated_at": "2027-01-01T02:46:33Z",
   "editions": [
+    {
+      "date": "2027-01-01",
+      "issue_num": 10,
+      "headline": "New Year's Day 2027: Data Centers, Local Models, and Security Audits",
+      "subhead": "From FBI probes and massive power grids to phone-sized language models and Emacs video players, today's tech news rings in 2027 with equal parts ambition and reality checks.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "reddit_count": 24,
+      "hn_count": 12,
+      "article_count": 14,
+      "paper_count": 5
+    },
     {
       "date": "2026-12-31",
       "issue_num": 9,
