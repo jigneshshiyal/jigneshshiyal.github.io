@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01T02:46:33Z",
+  "updated_at": "2027-01-02T02:46:09Z",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "issue_num": 11,
+      "headline": "Privacy Leaks, Local Hardware Flexes, and New Rules for 2027",
+      "subhead": "As new state tech laws take effect, the AI world is grappling with desktop data leaks, massive open-weight models, and whether chatbots can reconstruct shredded paper or compose music.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "reddit_count": 24,
+      "hn_count": 12,
+      "article_count": 14,
+      "paper_count": 5
+    },
     {
       "date": "2027-01-01",
       "issue_num": 10,
